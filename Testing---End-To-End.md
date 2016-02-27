@@ -1,6 +1,6 @@
 ### End to End Testing
 
-End to End testing allows developers to know if changes they made have affected the overall functioning of the application.  These tests are designed to test how controllers, services and components all fit together to accomplish a single goal, such as login or billing.  bhima uses [protractor](https://angular.github.io/protractor/#/) to run the end to end test suite.
+End to end testing allows developers to know if changes they made have affected the overall functioning of the application.  These tests are designed to test how controllers, services and components all fit together to accomplish a single goal, such as login or billing.  bhima uses [protractor](https://angular.github.io/protractor/#/) to run the end to end test suite.
 
 #### Running End To End Tests
 
