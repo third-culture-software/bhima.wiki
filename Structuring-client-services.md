@@ -9,7 +9,7 @@ In order to facilitate easily reading and reviewing the code (as well as nice JS
 
 Here is an example:
 ```js
-angular.module('bhima.services')           // note: we are creating a 'service' instead of a 'factory'
+angular.module('bhima.services')       // note: we are creating a 'service' instead of a 'factory'
 .service('SomeService', SomeService);  // note: this name contains the suffix Service
 
 SomeService.$inject = [ '$http', 'util' /*, other injects ... */];
