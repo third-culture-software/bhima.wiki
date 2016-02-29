@@ -26,7 +26,7 @@ function SomeService($http, util) {
   // .... 
 
   /**
-  * @desc The detail methods returns detailed records from the database
+  * The detail methods returns detailed records from the database
   * @param {Number} id A numerical id found in the database
   * @example
   * SomeService.detail(id)
@@ -41,7 +41,7 @@ function SomeService($http, util) {
   }
 
   /**
-  * @desc blah, blah, blah
+  * blah, blah, blah
   *  .... more JSDoc documentation
   */
   function someOtherMethod() {
