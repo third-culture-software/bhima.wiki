@@ -5,7 +5,7 @@ One common issue is that MySQL is not in the correct mode.  This can happen by i
 ```sql
 SELECT @@GLOBAL.sql_mode; -- should return 'STRICT_ALL_TABLES'
 ```
-If any result other than 'STRICT_ALL_TABLES' was returned, set MySQL to 'STRICT_ALL_TABLES' with the following command:
+If any result other than `STRICT_ALL_TABLES` is returned, set MySQL's sql_mode to `STRICT_ALL_TABLES` with the following command:
 ```sql
 SET GLOBAL sql_mode='STRICT_ALL_TABLES';
 ```
