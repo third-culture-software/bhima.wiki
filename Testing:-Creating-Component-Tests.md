@@ -13,7 +13,7 @@ The first step to adding testing to a component is to make a namespace tag for i
   <!-- contents of the patient card -->
 </div>
 ```
-You should never use an `id` attribute as a namespace - placing more than one component on the page will violate the HTML spec.  [See this reference for more details](https://www.w3.org/TR/html401/struct/global.html#h-7.5.2)
+You should never use an `id` attribute as a namespace - placing more than one component on the page will violate the HTML spec.  [See this reference for more details](https://www.w3.org/TR/html401/struct/global.html#h-7.5.2).
 
 #### Creating a test harness
 Once the component has been namespaced, it can easily be found on a page.  If more than one instance of the component exists on a page, it can be uniquely identified by the parent controller via an `id` attribute.  For example, suppose we have the following situation:
@@ -103,7 +103,7 @@ module.exports = {
   }
 };
 ```
-Now we can have the following test:
+Now we can write the following test:
 ```js
 
 var bhPatientCard = require('path/to/bhPatientCard.js');
@@ -120,6 +120,18 @@ describe('Some Controller', function () {
 
     // assert the card has been removed
     expect(element(by.id('card-3')).isPresent()).to.eventually.be.false;
+  });
+
+  it('Can still close a patient card without an id', function () {
+
+    // in this case, we expect only one patient card to be on the page.
+    expect(element(by.css('data-bh-patient-card')).isPresent()).to.eventually.be.true;
+
+    // close the only patient card on the page
+    bhPatientCard.close();
+
+    // make sure there are no more patient cards on the page.
+    expect(element(by.css('data-bh-patient-card')).isPresent()).to.eventually.be.false;
   });
 });
 ```
