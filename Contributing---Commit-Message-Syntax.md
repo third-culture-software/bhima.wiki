@@ -15,7 +15,7 @@ The basic template of a commit message should look like this: `<type>(<scope>): 
 Including more detail is always better than a single line.  To describe the changes, leave one newline between the commit header and the following descriptions.  These can be any number of lines or paragraphs.  The text should be written as either plain text or in markdown syntax.  Always limit columns to 80 characters.
 
 
-##### Examples
+#### Examples
 ```bash
 # This commit changes many client-side modules, re-writing 
 # documenation in jsdoc syntax
