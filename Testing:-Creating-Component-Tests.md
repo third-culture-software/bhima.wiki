@@ -125,13 +125,13 @@ describe('Some Controller', function () {
   it('Can still close a patient card without an id', function () {
 
     // in this case, we expect only one patient card to be on the page.
-    expect(element(by.css('data-bh-patient-card')).isPresent()).to.eventually.be.true;
+    expect(element(by.css(bhPatientCard.selector)).isPresent()).to.eventually.be.true;
 
     // close the only patient card on the page
     bhPatientCard.close();
 
     // make sure there are no more patient cards on the page.
-    expect(element(by.css('data-bh-patient-card')).isPresent()).to.eventually.be.false;
+    expect(element(by.css(bhPatientCard.selector)).isPresent()).to.eventually.be.false;
   });
 });
 ```
