@@ -1,3 +1,5 @@
+_NOTE: this guide has not been officially adopted by the bhima team._
+
 The purpose of commit messages are to help developers understand the project history, particularly when trying to find the introduction of a bug.  Commit messages also form the most basic form of feature documentation.  These guidelines are meant to help developers write commit messages that are clear, helpful, and easy to navigate.
 
 #### Commit Message Template
