@@ -1,4 +1,4 @@
-__NOTE: This guide has not been officially adopted by the bhima team.__
+_NOTE: This guide has not been officially adopted by the bhima team._
 
 This is a guide to help new contributors have clear and consistent branch names when contributing to the project.  Contributors are not forced to abide by these suggestions, but these guidelines will help ensure easy reviews and deployment of their branches.
 
