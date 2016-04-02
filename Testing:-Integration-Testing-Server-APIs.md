@@ -90,12 +90,12 @@ Since that majority of bhima's integration tests concern APIs, below is a quick 
  - [ ] `DELETE /resources/:id` should fail (`400 BAD REQUEST`) if the resource has a constraint preventing it from being deleted.  For example, a reference constraint.
 
 #### Tips & Tricks
- 1. Use `before(helpers.login(agent))` instead of `beforeEach(helpers.login(agent))` in your tests.  This will reduce the number of HTTP login requests form one request per test suite to one request per test function.  Currently, we are sending 281 login requests.  If we change every file to use `before()` we would only send 35 (on master).
+ 1. Use `before(helpers.login(agent))` instead of `beforeEach(helpers.login(agent))` in your tests.  This will reduce the number of HTTP login requests form one request per test suite to one request per test function.
 
  2. Prefer using the `helpers.api.created()`, `helpers.api.listed()`, etc, functions as described here.  They are much easier to read, and reduce the number of lines of code Steven has to review.  It also will reduce the number of bugs in your code - it is easier to make a typo in six lines of code than in one line.  Finally, it it ensure that your API behaves the same way as all other developers.
 
  3. Ensure your JSLint does not throw errors for mocha's `describe()`, `it()`, `beforeEach()`, etc, functions.  We have configured the .jshintrc file in the repository to not throw errors for these functions.  You no longer need to start your tests with  `/* global describe, it, beforeEach */`.  If you still have errors, your JSLint is not using bhima's lint rules, and it will be impossible to know if your code is up to bhima's standards.
 
- 4. There really isn't a need to write "METHOD : VERB, PATH : /route" in front of every integration test.  Simply writing "VERB /route" is much easier to read in the console, when a test does break.  If we conform to these standards, it will be much easier to debug in the future.
+ 4. There really isn't a need to write "METHOD : VERB, PATH : /route" in front of every integration test.  Simply writing "VERB /route" is much easier to read in the console, when a test does break.  Conforming to these standards allows much easier debugging in the future.
 
- 5. Tests should never expect to receive an InternalServerError (500).  If that error is returned, it means the server broke.  You should always expect to see a 4XX error code from the server, if an error is expected.  Here is the full list of HTTP codes that we expect to have returned for API endpoints.
+ 5. Tests should never expect to receive an InternalServerError (500).  If that error is returned, it means the server broke.  You should always expect to see a 4XX error code from the server, if an error is expected.  [Here is the full list of HTTP codes](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs) that we expect to have returned for API endpoints.
