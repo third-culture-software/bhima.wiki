@@ -89,8 +89,7 @@ Since that majority of bhima's integration tests concern APIs, below is a quick 
  - [ ] `DELETE /resources/unknown` should fail (`404 NOT FOUND`) for an unknown `id`.
  - [ ] `DELETE /resources/:id` should fail (`400 BAD REQUEST`) if the resource has a constraint preventing it from being deleted.  For example, a reference constraint.
 
-##### Tips & Tricks
-
+#### Tips & Tricks
  1. Use `before(helpers.login(agent))` instead of `beforeEach(helpers.login(agent))` in your tests.  This will reduce the number of HTTP login requests form one request per test suite to one request per test function.  Currently, we are sending 281 login requests.  If we change every file to use `before()` we would only send 35 (on master).
 
  2. Prefer using the `helpers.api.created()`, `helpers.api.listed()`, etc, functions as described here.  They are much easier to read, and reduce the number of lines of code Steven has to review.  It also will reduce the number of bugs in your code - it is easier to make a typo in six lines of code than in one line.  Finally, it it ensure that your API behaves the same way as all other developers.
