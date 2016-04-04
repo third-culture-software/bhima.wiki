@@ -58,7 +58,7 @@ beforeEach(inject(function ($rootScope) {
 });
 ```
 
-**Note: Custom BHIMA services cannot be injected using the Angular literal dependency injection (for example how we imported the default Angular service $rootScope) - however we can use `_UnderscoreSyntax_` to ensure Angular can import the server.
+**Note: Custom BHIMA services cannot be injected using the Angular literal dependency injection (for example how we imported the default Angular service $rootScope) - however we can use** `_UnderscoreSyntax_` **to ensure Angular knows how to import the service.**
 ```js
 // inject the custom BHIMA SessionService (remember unless it is a default Angular service `_` must be used
 var Session;
