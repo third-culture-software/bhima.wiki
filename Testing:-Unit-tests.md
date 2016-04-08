@@ -4,7 +4,7 @@ Unit tests are central to the 2.x focus on small modular components that interac
 ### Benefits 
 1. Fast - Unit tests run independent of the overall application, as they do not require the environment set-up/ destruction they can be run rapidly and in real time. 
 2. Wide code coverage - Unit tests can be written to cover controllers, components, directives, services, factories, filters; just about any Angular module can be unit tested.
-3. Focussed - Unit tests are designed to test very small and focussed functionality, this provides confidence when stringing together many different modules. It also allows [end to end tests](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-End-to-End-Application-Testing) to focus more on abstract concepts. 
+3. Focused - Unit tests are designed to test very small and focused functionality, this provides confidence when stringing together many different modules. It also allows [end to end tests](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-End-to-End-Application-Testing) to focus more on abstract concepts. 
 
 ## Running Unit Tests
 Unit tests are run using the [karma test runner](https://karma-runner.github.io/0.13/index.html), they can be run using the command line interface. 
