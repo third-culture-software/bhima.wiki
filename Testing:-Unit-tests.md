@@ -1,5 +1,7 @@
 ## Unit Testing 
-Unit tests are central to the 2.x focus on small modular components that interact with each other in a testable, maintainable way. Unit tests allow us to test each individual interaction (component) making sure that as we make changes to the application the behaviour is still as expected. 
+Unit tests are central to the 2.x focus on small modular components that interact with each other in a testable, maintainable way. Unit tests allow us to test each individual interaction (component) making sure that as we make changes to the application the behavior is still as expected. 
+
+__NOTE:__ Travis is now configured to run integration tests automatically.
 
 ### Benefits 
 1. Fast - Unit tests run independent of the overall application, as they do not require the environment set-up/ destruction they can be run rapidly and in real time. 
