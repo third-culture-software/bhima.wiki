@@ -37,9 +37,6 @@ FU.input('Controller.model.value', 'Some new Value');
 
 // checks the second radio button with ng-model="Controller.model.radioValue"
 FU.radio('Controller.model.radioValue', 2);
-
-// clears the input with ng-model="Controller.model.value"
-FU.clear('Controller.model.value');
 ```
 ##### Validation States
 ```js
