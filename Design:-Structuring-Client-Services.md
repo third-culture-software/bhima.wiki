@@ -17,8 +17,8 @@ SomeService.$inject = [ '$http', 'util' /*, other injects ... */];
 function SomeService($http, util) {
   var service = this;  // note: we are aliasing the `this` reference.
 
-  /** @method detail */
-  service.detail = detail;
+  /** @method read */
+  service.read = read;
 
   /** @method someOtherMethod */
   service.someOtherMethod = someOtherMethod;
@@ -26,16 +26,16 @@ function SomeService($http, util) {
   // .... 
 
   /**
-  * The detail methods returns detailed records from the database
+  * The read methods returns detailed records from the database
   * @param {Number} id A numerical id found in the database
   * @example
-  * SomeService.detail(id)
+  * SomeService.read(id)
   * .then(function (record) {
   *   vm.record = record;
   * });
   * @returns {Object} promise A promise object with the response.body inside.
   */
-  function detail(id) {
+  function read(id) {
     return $http.get('/some/endpoint' + id)
        .then(util.unwrapHttpResponse);
   }
