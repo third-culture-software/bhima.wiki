@@ -98,4 +98,4 @@ Since that majority of bhima's integration tests concern APIs, below is a quick 
 
  4. There really isn't a need to write "METHOD : VERB, PATH : /route" in front of every integration test.  Simply writing "VERB /route" is much easier to read in the console, when a test does break.  Conforming to these standards allows much easier debugging in the future.
 
- 5. Tests should never expect to receive an InternalServerError (500).  If that error is returned, it means the server broke.  You should always expect to see a 4XX error code from the server, if an error is expected.  [Here is the full list of HTTP codes](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs) that we expect to have returned for API endpoints.
+ 5. Tests should never expect to receive an `InternalServerError` (500).  If that error is returned, it means the server broke.  You should always expect to see a 4XX error code from the server, if an error is expected.  [Here is the full list of HTTP codes](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs) that we expect to have returned for API endpoints.
