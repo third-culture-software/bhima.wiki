@@ -18,24 +18,18 @@ Integration testing takes less than a few minutes.  Performance varies by machin
 Integration tests are designed to ensure that all APIs have uniform behavior, and should test every possible HTTP endpoint. Complex endpoints (such as a `/search?paramA=valueA&paramB=valueB`) should have a variety of tests that demonstrate the endpoint can handle complex queries and fail gracefully.  Because integration tests are lightweight, more tests are generally better than fewer tests.
 
 #### Writing Integration Tests
+For easy testing, the following variables are globally available (`setup.js` binds them to the `global` object).
+ 1. `chai` (configured with `chai-as-promised` and `chai-datetime`).
+ 2. `agent` - the HTTP agent for making API requests
+
 In order to create uniform behavior between APIs, bhima has [helper utilities](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/server/test/api/helpers.js) to facilitate writing new tests.  As always, see the source for full documentation.
 ```js
-var chai = require('chai');
-var helpers = require('./helpers');
+const helpers = require('./helpers');
 
-// configure the test environment
-helpers.configure(chai);
+// you can now use helpers.api.* to check for proper API responses
 ```
 
-##### Testing Secure Routes
-Most API tests are against protect routes which require a session.  There is a method `login()` to facilitate these types of tests.
-```js
-// get a chai-http instance to use
-var agent = chai.request.agent(helpers.baseUrl);
-
-// before the test, make sure we are signed in
-before(helpers.login(agent));
-```
+The `agent` provided globally is already logged in!  You can go ahead an begin making requests to the server without any additional setup.
 
 ##### Testing CRUD APIs
 The most frequently created APIs are CRUD APIs that perform specific database actions via HTTP verbs and reply with specific HTTP status codes to indicate the result of the action.  Since these tests are so common, there are some utilities to help evaluate the status of a request.
