@@ -14,3 +14,7 @@ Resources for Testing:
  2. [End-to-End](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-End-to-End-Application-Testing)
  3. [Unit Test](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-Unit-tests)
  4. [Server APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-Integration-Testing-Server-APIs)
+
+Design Resources for Modules:
+ 1. Cash Payments
+ 2. Patient Invoices
