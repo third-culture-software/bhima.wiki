@@ -16,5 +16,6 @@ Resources for Testing:
  4. [Server APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-Integration-Testing-Server-APIs)
 
 Design Resources for Modules:
- 1. Cash Payments
+ 1. [Cash Payments](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Cash-Payment-Design)
  2. Patient Invoices
+ 3. [Exchange Rates](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Exchange-Rate-Design)
