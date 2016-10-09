@@ -20,9 +20,8 @@ In general, exchange rates are only set when the rate changes.  Exchange rates a
 
 Using the above table, bhima's algorithm will compute:
  1. The rate on Jan 1st was 930FC.
- 2. The rate on Jan 5th was 945FC.
- 3. The rate on Jan 6th was 945FC.
- 4. The rate on Jan 11th was 945FC.
- 5. The rate on Jan 12th was 965FC.
- 6. The rate on Jan 16th was 950FC.
- 7. The rate on March 12th was 1000FC.
+ 2. The rate on Jan 6th was 945FC.
+ 3. The rate on Jan 11th was 945FC.
+ 4. The rate on Jan 12th was 965FC.
+ 5. The rate on Jan 16th was 950FC.
+ 6. The rate on March 12th was 1000FC.
