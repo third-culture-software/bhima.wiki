@@ -1,15 +1,13 @@
-Welcome to the bhima-2.X wiki!
-
 Resources for Contributors:
  1. [Advice on Branch Names](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Branch-Naming-Syntax)
  2. [Advice on Commit Syntax](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Commit-Message-Syntax)
  3. [Structuring Components](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Structuring-a-Component)
 
-Resources for Designing:
+Resources for Designs:
  1. [CRUD APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs)
  2. [Client Services](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Structuring-Client-Services)
 
-Resources for Testing:
+Resources for Tests:
  1. [Components](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-Creating-Component-Tests)
  2. [End-to-End](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-End-to-End-Application-Testing)
  3. [Unit Test](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Testing:-Unit-tests)
