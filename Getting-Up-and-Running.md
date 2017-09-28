@@ -4,7 +4,7 @@ If you want to get a local version of BHIMA running, we've prepped some sample d
 
 It pulls all its information out of the [.env.development](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/.env.development) file to figure out what the database should be and so forth.
 
-Once that file is built, it can can be used to fun trials of the application.  Our team is split into Linux and Windows devs and so we try to support both for development:
+Once that file is built, it can can be used to run trials of the application.  Our team is split into Linux and Windows devs and so we try to support both for development:
  
 **Linux**
 ```sh
