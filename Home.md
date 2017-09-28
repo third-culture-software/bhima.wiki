@@ -1,7 +1,8 @@
 Resources for Contributors:
- 1. [Advice on Branch Names](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Branch-Naming-Syntax)
- 2. [Advice on Commit Syntax](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Commit-Message-Syntax)
- 3. [Structuring Components](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Structuring-a-Component)
+ 1. [Getting Up and Running](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Getting-Up-and-Running)
+ 2. [Advice on Branch Names](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Branch-Naming-Syntax)
+ 3. [Advice on Commit Syntax](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Commit-Message-Syntax)
+ 4. [Structuring Components](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Structuring-a-Component)
 
 Resources for Designs:
  1. [CRUD APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs)
