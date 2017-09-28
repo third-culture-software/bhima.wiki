@@ -19,7 +19,9 @@ npm run dev_windows
 Now you should have a server up and listening on whatever port you put in your `.env` file - by default it is [8080](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/.env.development#L2).  Opening http://localhost:8080 in your browser will get you to the login page.
 
 Note - our clientele is mainly in Africa so everything might be in French by default.  If so, you can change the language with the little caret in the top left corner of the login panel.  Your language will be cached, so you only need to do this once.  This procedure is shown below:
+
 ![loginpagelanguagechange](https://user-images.githubusercontent.com/896472/30957605-a501337a-a432-11e7-80f6-2b83f90c1000.png)
+
 _Fig 1: Changing the Language on the Login Page_
 
 The username will be **admin** and the password **admin**.  It will automatically reroute you to the landing page.  There should be a folder tree to the left side of the page.  If there is not, click the bar that says "Navigation" and it will appear.  Clicking folders and links in these folders will route you around the application.  Have fun!
