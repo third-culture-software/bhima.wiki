@@ -24,6 +24,6 @@ Note - our clientele is mainly in Africa so everything might be in French by def
 
 _Fig 1: Changing the Language on the Login Page_
 
-The username will be **admin** and the password **admin**.  It will automatically reroute you to the landing page.  There should be a folder tree to the left side of the page.  If there is not, click the bar that says "Navigation" and it will appear.  Clicking folders and links in these folders will route you around the application.  Have fun!
+The username will be **superuser** and the password **superuser**.  It will automatically reroute you to the landing page.  There should be a folder tree to the left side of the page.  If there is not, click the bar that says "Navigation" and it will appear.  Clicking folders and links in these folders will route you around the application.  Have fun!
 
 If you run into any problems with the setup, please [tell us about it](https://github.com/IMA-WorldHealth/bhima-2.X/issues/new).  Feel free to give us feedback liberally, every little bit of information helps us make a better product for you.
