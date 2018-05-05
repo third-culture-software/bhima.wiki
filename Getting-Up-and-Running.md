@@ -1,6 +1,6 @@
 Getting up and running on BHIMA can be complicated - this wiki should help get you started with a demo so you can actually _see_ the software.  ~~If you just want to browse the software, you can check out our online demo: http://demo.bhi.ma (username: admin, password admin).~~  Edit: currently down.
 
-If you want to get a local version of BHIMA running, we've prepped some sample data for you!  It built using the bash script [build-developmental-database.sh](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/sh/build-development-database.sh).  Though it is written in bash, it should run without _too_ much issue under git bash on Windows, if that is your developmental environment.
+If you want to get a local version of BHIMA running, we've prepped some sample data for you!  It built using the bash script [build-database.sh](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/sh/build-database.sh).  Though it is written in bash, it should run without _too_ much issue under git bash on Windows, if that is your developmental environment.
 
 It pulls all its information out of the [.env.development](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/.env.development) file to figure out what the database should be and so forth.
 
