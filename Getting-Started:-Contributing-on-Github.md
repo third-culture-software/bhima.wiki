@@ -33,7 +33,7 @@ git remote add upstream https://github.com/IMA-WorldHealth/bhima-2.X.git
 ### Step 4: Find an Issue to Work On
 All our work is documented by [issues](https://github.com/IMA-WorldHealth/bhima-2.X/issues).  Issues are usually either feature requests, bug reports, design discussions, or proposals for code and procedural enhancements. Anyone can create them - including you!
 
-A good place to start is the issues labeled [First Time Contributor](https://github.com/IMA-WorldHealth/bhima-2.X/labels/first%20time%20contributor).  These are usually simple to tackle and are marked so that a new contributor can easily jump in.
+A good place to start is the issues labeled [First Time Contributor](https://github.com/IMA-WorldHealth/bhima-2.X/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).  These are usually simple to tackle and are marked so that a new contributor can easily jump in.
 
 
 
