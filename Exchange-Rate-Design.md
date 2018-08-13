@@ -23,5 +23,5 @@ Using the above table, bhima's algorithm will compute:
  2. The rate on Jan 6th was 945FC.
  3. The rate on Jan 11th was 945FC.
  4. The rate on Jan 12th was 965FC.
- 5. The rate on Jan 16th was 950FC.
+ 5. The rate on Jan 17th was 950FC.
  6. The rate on March 12th was 1000FC.
