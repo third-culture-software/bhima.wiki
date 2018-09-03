@@ -79,3 +79,20 @@ $scope.form.val.$setViewValue(...
 ```
 
 This documentation will be expanded as unit tests are integrated into the standard code review/ development workflow. 
+
+#### Module dependencies 'gotchas' 
+**`$injector` Error thrown**
+
+It is important to note that any dependency of the injected Service, *as well as their dependencies*, will have to be included in the `beforeEach` module import, otherwise the test will fail on citing an `$injector` error. For example: 
+```js
+// ensure all required modules are available
+// it is important to note that `SessionService` relies on `angularMoment`, if this is not imported 
+// and made available to this test file, an `$injector` error will be thrown
+var Session;
+
+beforeEach(module('bhima.services', 'angualarMoment'));
+
+beforeEach(inject((_SessionService_) => { 
+  Session = _SessionService_;
+}));
+```
