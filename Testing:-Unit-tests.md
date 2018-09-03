@@ -86,11 +86,12 @@ This documentation will be expanded as unit tests are integrated into the standa
 It is important to note that any dependency of the injected Service, *as well as their dependencies*, will have to be included in the `beforeEach` module import, otherwise the test will fail on citing an `$injector` error. For example: 
 ```js
 // ensure all required modules are available
-// it is important to note that `SessionService` relies on `angularMoment`, if this is not imported 
-// and made available to this test file, an `$injector` error will be thrown
+// it is important to note that `SessionService` relies on `angularMoment` and `ngStorage`
+// if this is not imported and made available to this test file, an `$injector` error 
+// will be thrown
 var Session;
 
-beforeEach(module('bhima.services', 'angualarMoment'));
+beforeEach(module('bhima.services', 'angualarMoment', 'ngStorage'));
 
 beforeEach(inject((_SessionService_) => { 
   Session = _SessionService_;
