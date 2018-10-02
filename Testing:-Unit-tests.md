@@ -97,3 +97,24 @@ beforeEach(inject((_SessionService_) => {
   Session = _SessionService_;
 }));
 ```
+
+#### Template 'gotchas' 
+
+If you get an error such as the following:
+```sh
+	Error: Unexpected request: GET /modules/templates/bhFilterToggle.tmpl.html
+```
+This may be because you used an _absolute path_ in your controller's template field. Karma cannot resolve the absolute path, instead it needs a relative path.  Change:
+```js
+{
+  template : '/modules/templates/bhFilterToggle.tmpl.html',
+  // etc...
+}
+```
+to 
+```js
+{
+  template: 'modules/templates/bhFilterToggle.tmpl.html', // look ma, no beginning slash!
+  // etc ...
+}
+```
