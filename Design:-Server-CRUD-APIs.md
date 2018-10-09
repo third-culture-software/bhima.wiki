@@ -1,4 +1,4 @@
-Server APIs are the backbone of any data-driven application.  In bhima, most database entities have an HTTP frontend to allow the client to perform CRUD (Create, Read, Update, and Delete) operations on them.  This guide will formalize the best practices for HTTP APIs so far.
+Server APIs are the backbone of any data-driven application.  In bhima, most database entities have an HTTP frontend to allow the client to perform CRUD (Create, Read, Update, and Delete) operations on them.  This guide will formalize the best practices for HTTP APIs so far.  Note that `/resource` should be a plural noun.
 
 #### API Design
 | HTTP Verb | HTTP Route      | Controller Method | Expected Response Codes         |
