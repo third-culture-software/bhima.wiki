@@ -6,14 +6,9 @@ It pulls all its information out of the [.env.development](https://github.com/IM
 
 Once that file is built, it can can be used to run trials of the application.  Our team is split into Linux and Windows devs and so we try to support both for development:
  
-**Linux**
+**start**
 ```sh
 npm run dev
-```
-
-**Windows**
-```cmd
-npm run dev_windows
 ```
 
 Now you should have a server up and listening on whatever port you put in your `.env` file - by default it is [8080](https://github.com/IMA-WorldHealth/bhima-2.X/blob/master/.env.development#L2).  Opening http://localhost:8080 in your browser will get you to the login page.
