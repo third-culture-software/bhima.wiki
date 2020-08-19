@@ -4,6 +4,9 @@ Resources for Contributors:
  3. [Advice on Commit Syntax](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Commit-Message-Syntax)
  4. [Structuring Components](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Contributing:-Structuring-a-Component)
 
+Resources for Developers:
+ 1. [Pull Requests Status Summary](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Pull-Requests-Status-Summary)
+
 Resources for Designs:
  1. [CRUD APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs)
  2. [Client Services](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Structuring-Client-Services)
