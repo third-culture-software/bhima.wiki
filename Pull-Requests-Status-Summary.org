@@ -1,5 +1,3 @@
-Updated: 2020-08-19 3:03 pm UTC
-
 | Pull | Title                                          | User        | Size | Files | Pass | Waiting for    | Status              |
 |------+------------------------------------------------+-------------+------+-------+------+----------------+---------------------|
 | 4833 | Add address on enterprise details              | mbayopanda  | S    |    11 |      |                |                     |
@@ -9,3 +7,5 @@ Updated: 2020-08-19 3:03 pm UTC
 | 4791 | enforce account types on groups                | jniles      | L    |     6 | NO   | JN fix test    | CI fail             |
 | 4762 | Lot tags feature                               | mbayopanda  | XL   |    30 | Yes  | JN check fixes | Updated; tests pass |
 | 4542 | add BrowserStack config                        | jniles      | XL   |    14 | NO   | JN fix test    | CI fail             |
+
+Updated: 2020-08-19 3:03 pm UTC
