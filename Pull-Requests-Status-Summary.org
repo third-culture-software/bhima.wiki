@@ -1,7 +1,7 @@
 Updated: 
 
 | Pull | Title                                          | User        | Size | Files | Pass | Waiting for    | Status              |
-|------|------------------------------------------------|-------------|------|-------|------|----------------|---------------------|
+|------+------------------------------------------------+-------------+------+-------+------+----------------+---------------------|
 | 4833 | Add address on enterprise details              | mbayopanda  | S    |    11 |      |                |                     |
 | 4832 | Stock Entry: solve checking at least one issue | jeremielodi | XS   |     1 |      |                | Labels: Bug Fix     |
 | 4824 | Updated login label on main login page         | jmcameron   | XS   |     2 | Yes  | BMP check      | JMC pushed fix      |
