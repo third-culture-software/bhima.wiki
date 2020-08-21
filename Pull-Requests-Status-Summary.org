@@ -1,4 +1,4 @@
-#+TITLE: BHIMA Pull Requests Status Summary 2020-08-22 6:31 pm UTC
+* Updated: 2020-08-22 6:31 pm UTC
 
 | Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                         |
 |------+---------------------------------------------+-------------+------+-------+------+-----------------------+--------------------------------|
@@ -9,5 +9,3 @@
 | 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? fix test          | CI fail                        |
 | 4762 | Lot tags feature                            | mbayopanda  | XL   |    32 | Yes  | JN rereview?          | BMP Updated                    |
 | 4542 | add BrowserStack config                     | jniles      | XL   |    14 | NO   | JN fix test           | CI fail                        |
-
-Updated: 2020-08-22 6:31 pm UTC
