@@ -1,3 +1,5 @@
+#+TITLE: BHIMA Pull Requests Status Summary 2020-08-22 6:31 pm UTC
+
 | Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                         |
 |------+---------------------------------------------+-------------+------+-------+------+-----------------------+--------------------------------|
 | 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL ask for review?    | JMC says functions okay.       |
@@ -8,4 +10,4 @@
 | 4762 | Lot tags feature                            | mbayopanda  | XL   |    32 | Yes  | JN rereview?          | BMP Updated                    |
 | 4542 | add BrowserStack config                     | jniles      | XL   |    14 | NO   | JN fix test           | CI fail                        |
 
-Updated: 2020-08-22 6:13 pm UTC
+Updated: 2020-08-22 6:31 pm UTC
