@@ -8,5 +8,4 @@
 | 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | JL Updated;  JMC says it functions okay |
 | 4836 | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | JN to ask for review? | Is this finished?                       |
 | 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? to fix test       | CI fail                                 |
-| 4762 | Lot tags feature                            | mbayopanda  | XL   |    33 | NO   | BMP to update?        | CI fail; BMP Updated, JN suggests fixes |
 | 4542 | add BrowserStack config                     | jniles      | XL   |    14 | NO   | JN to fix test        | CI fail                                 |
