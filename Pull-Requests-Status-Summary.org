@@ -2,7 +2,7 @@
 
 | Pull | Title                                       | User        | Size | Files | Pass | Waiting for                        | Status                                       |
 |------+---------------------------------------------+-------------+------+-------+------+------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4847][4847]] | fix: ensure sane accounts in test data      | jniles      | XS   |     1 | Yes  | JN to ask for review?              | Completed?   Labels: Bug                     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4847][4847]] | fix: ensure sane accounts in test data      | jniles      | XS   |     1 | Yes  | JN to ask for review?              | Completed? <br> Labels: Bug                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4839][4839]] | Improve stock lot highlighting              | jmcameron   | S    |     6 | Yes  | JMC to update                      | JN suggested updates                         |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | donor management module                     | jeremielodi | XL   |    26 | Yes  | JL to fix problem, ask for review? | JL Updated;  JMC tested again; found problem |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4836][4836]] | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | CL to review                       | JN asked; JMC reviewed.                      |
