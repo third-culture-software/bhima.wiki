@@ -3,7 +3,7 @@
 | Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                                  |
 |------+---------------------------------------------+-------------+------+-------+------+-----------------------+-----------------------------------------|
 | 4839 | Improve stock lot highlighting              | jmcameron   | S    |     6 | Yes  | JMC to update         | JN suggested updates                    |
-| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | In process?  JMC says functions okay    |
+| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | In process?  JMC says it functions okay |
 | 4836 | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | JN to ask for review? | Is this finished?                       |
 | 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? to fix test       | CI fail                                 |
 | 4762 | Lot tags feature                            | mbayopanda  | XL   |    33 | NO   | BMP to update?        | CI fail; BMP Updated, JN suggests fixes |
