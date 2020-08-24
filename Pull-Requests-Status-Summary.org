@@ -2,8 +2,10 @@
 
 | Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                                  |
 |------+---------------------------------------------+-------------+------+-------+------+-----------------------+-----------------------------------------|
+| 4847 | fix: ensure sane accounts in test data      | jniles      | XS   |     1 | Yes  | ?                     | Completed?   Labels: Bug                |
+| 4840 | bump @ima-worldhealth/coral to 2.2.0        | Bot         | M    |     2 | Yes  | ?                     | Labels: dependencies                    |
 | 4839 | Improve stock lot highlighting              | jmcameron   | S    |     6 | Yes  | JMC to update         | JN suggested updates                    |
-| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | In process?  JMC says it functions okay |
+| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | JL Updated;  JMC says it functions okay |
 | 4836 | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | JN to ask for review? | Is this finished?                       |
 | 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? to fix test       | CI fail                                 |
 | 4762 | Lot tags feature                            | mbayopanda  | XL   |    33 | NO   | BMP to update?        | CI fail; BMP Updated, JN suggests fixes |
