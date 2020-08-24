@@ -1,12 +1,10 @@
 *** Updated: 2020-08-22 11:31 pm UTC by @jmcameron
 
-| Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                         |
-|------+---------------------------------------------+-------------+------+-------+------+-----------------------+--------------------------------|
-| 4839 | Improve stock lot highlighting              | jmcameron   | S    |     6 | Yes  | Reviews               | First cut by JMC               |
-| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL ask for review?    | JMC says functions okay.       |
-| 4836 | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | JN ask for review?    | Is this finished?              |
-| 4833 | Add address on enterprise details           | mbayopanda  | M    |    11 | Yes  | JN check, then Bors+? | BMP updated per JN suggestions |
-| 4824 | Updated login label on main login page      | jmcameron   | XS   |     2 | Yes  | BMP check again       | JMC pushed fix                 |
-| 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? fix test          | CI fail                        |
-| 4762 | Lot tags feature                            | mbayopanda  | XL   |    32 | Yes  | JN rereview?          | BMP Updated                    |
-| 4542 | add BrowserStack config                     | jniles      | XL   |    14 | NO   | JN fix test           | CI fail                        |
+| Pull | Title                                       | User        | Size | Files | Pass | Waiting for           | Status                                  |
+|------+---------------------------------------------+-------------+------+-------+------+-----------------------+-----------------------------------------|
+| 4839 | Improve stock lot highlighting              | jmcameron   | S    |     6 | Yes  | JMC to update         | JN suggested updates                    |
+| 4837 | donor management module                     | jeremielodi | XL   |    16 | Yes  | JL to ask for review? | In process?  JMC says functions okay    |
+| 4836 | update test inventory group expiration flag | jniles      | S    |     1 | Yes  | JN to ask for review? | Is this finished?                       |
+| 4805 | bump angular-ui-router                      | Bot         | S    |     2 | NO   | JN? to fix test       | CI fail                                 |
+| 4762 | Lot tags feature                            | mbayopanda  | XL   |    33 | NO   | BMP to update?        | CI fail; BMP Updated, JN suggests fixes |
+| 4542 | add BrowserStack config                     | jniles      | XL   |    14 | NO   | JN to fix test        | CI fail                                 |
