@@ -1,4 +1,6 @@
-| Pull | Title  [6 Pull Requests]                 | User | Size | Files | Pass | Waiting for                        | Status                               |
+*6 Pull Requests*
+
+| Pull | Title                                    | User | Size | Files | Pass | Waiting for                        | Status                               |
 |------+------------------------------------------+------+------+-------+------+------------------------------------+--------------------------------------|
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4866][4866]] | algorithm for quantity in stock          | JN   | XL   |     6 | Yes  | JN to fix?                         | Bors merge conflict                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4865][4865]] | Alert about expiration in stock registry | MBP  | XL   |     7 | Yes  | MBP to update                      | JN & JMC reviewed, suggested updates |
