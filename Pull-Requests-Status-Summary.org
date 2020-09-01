@@ -2,9 +2,9 @@
 
 | Pull | Title                                    | User | Size | Files | Pass | Waiting for                        | Status                               |
 |------+------------------------------------------+------+------+-------+------+------------------------------------+--------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4866][4866]] | algorithm for quantity in stock          | JN   | XL   |     6 | Yes  | JN to fix?                         | Bors merge conflict                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4866][4866]] | Algorithm for quantity in stock          | JN   | XL   |     6 | Yes  | JN to fix?                         | Bors merge conflict                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4865][4865]] | Alert about expiration in stock registry | MBP  | XL   |     7 | Yes  | MBP to update                      | JN & JMC reviewed, suggested updates |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements           | CL   | XL   |    30 | NO   | CL to fix issues and tests         | Working on test; JMC suggested fixes |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | donor management module                  | JL   | XL   |    26 | Yes  | JL to fix problem, ask for review? | MBP reviewed; some issues to address |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4805][4805]] | bump angular-ui-router                   | Bot  | S    |     2 | NO   | JN? to fix test                    | CI fail                              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4542][4542]] | add BrowserStack config                  | JN   | XL   |    14 | NO   | JN to fix test                     | CI fail                              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Donor management module                  | JL   | XL   |    26 | Yes  | JL to fix problem, ask for review? | MBP reviewed; some issues to address |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4805][4805]] | Bump angular-ui-router                   | Bot  | S    |     2 | NO   | JN? to fix test                    | CI fail                              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4542][4542]] | Add BrowserStack config                  | JN   | XL   |    14 | NO   | JN to fix test                     | CI fail                              |
