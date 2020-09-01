@@ -8,3 +8,5 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | donor management module                                  | JL   | XL   |    26 | Yes  | JL to fix problem, ask for review? | MBP reviewed; some issues to address |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4805][4805]] | bump angular-ui-router                                   | Bot  | S    |     2 | NO   | JN? to fix test                    | CI fail                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4542][4542]] | add BrowserStack config                                  | JN   | XL   |    14 | NO   | JN to fix test                     | CI fail                              |
+
+#+TBLFM: @6$1='(length '(@I..@II))::@7$1=vlen(@I..@II)
