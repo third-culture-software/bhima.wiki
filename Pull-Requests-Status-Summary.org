@@ -1,6 +1,5 @@
-| Pull | Title  [8 Pull Requests]                                 | User | Size | Files | Pass | Waiting for                        | Status                               |
+| Pull | Title  [7 Pull Requests]                                 | User | Size | Files | Pass | Waiting for                        | Status                               |
 |------+----------------------------------------------------------+------+------+-------+------+------------------------------------+--------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4874][4874]] | bug(Stock exit from requisition)                         | CL   | XS   |     1 | Yes  | MBP to review                      | In process                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4866][4866]] | algorithm for quantity in stock                          | JN   | XL   |     6 | Yes  | JN to fix?                         | Bors merge conflict                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4865][4865]] | Alert about expiration in stock registry                 | MBP  | XL   |     7 | Yes  | MBP to update                      | JN & JMC reviewed, suggested updates |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4857][4857]] | Swapped inventory/lot labels on expiration warning block | JMC  | XS   |     1 | Yes  | JL to review                       | Ready to go                          |
