@@ -2,9 +2,9 @@
 
 | Pull | Title                           | User | Size | Files | Pass | Waiting for                | Status                                              |
 |------+---------------------------------+------+------+-------+------+----------------------------+-----------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4883][4883]] | improve stock documentation     | JN   | S    |     4 | NO   | JN to update?              | Tests failing; JMC reviewed                         |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4882][4882]] | use .env for application config | JN   | XL   |    23 | NO   | JN to finish?              | Tests failing; In progress? JL updated              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements  | CL   | XL   |    30 | NO   | CL to fix issues and tests | Tests failing; Working on test; JMC suggested fixes |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Donor management module         | JL   | XL   |    30 | NO   | Reviews?                   | Tests failing; JL updated                           |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4805][4805]] | Bump angular-ui-router          | Bot  | S    |     2 | NO   | ?? to fix test             | Tests failing; CI failing before test problems      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4542][4542]] | Add BrowserStack config         | JN   | XL   |    14 | NO   | ?? to fix test             | Tests failing; CI failing before test problems      |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4883][4883]] | improve stock documentation     | JN   | S    |     4 | NO   | JN to update?              | *Tests failing*; JMC reviewed                         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4882][4882]] | use .env for application config | JN   | XL   |    23 | NO   | JN to finish?              | *Tests failing*; In progress? JL updated              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements  | CL   | XL   |    30 | NO   | CL to fix issues and tests | *Tests failing*; Working on test; JMC suggested fixes |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Donor management module         | JL   | XL   |    30 | NO   | Reviews?                   | *Tests failing*; JL updated                           |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4805][4805]] | Bump angular-ui-router          | Bot  | S    |     2 | NO   | ?? to fix test             | *Tests failing*; CI failing before test problems      |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4542][4542]] | Add BrowserStack config         | JN   | XL   |    14 | NO   | ?? to fix test             | *Tests failing*; CI failing before test problems      |
