@@ -1,5 +1,7 @@
 *9 Pull Requests (excluding Draft and Chore/bump bot PRs)*
 
+#+OPTIONS: @:nil
+
 | Pull | Title                                               | User | Size | Files | Pass | Waiting for                                                             | Status                                                                                    |
 |------+-----------------------------------------------------+------+------+-------+------+-------------------------------------------------------------------------+-------------------------------------------------------------------------------------------|
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5053][5053]] | Allow all depots to add sub-depots from action menu | JMC  | XS   |     2 | NO   | Global test failure issues to be fixed. <br> CL to review.              | Probably ready for release.                                                               |
@@ -13,4 +15,3 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside      | MBP  | XL   |    25 | NO   | MBP to update (fix codacity complaints, merge conflict)                 | Work in progress? JN reviewed, suggested updates.  Merge conflict.                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements                      | CL   | XL   |    30 | NO   | CL to mark as Draft. POSTPONED temporarily                              | ON HOLD; CI tests failing; merge conflicts with master need fixing; JMC suggested fixes   |
 
-#+OPTIONS: @:nil
