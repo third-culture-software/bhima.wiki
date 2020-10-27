@@ -13,4 +13,4 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside      | MBP  | XL   |    25 | NO   | MBP to update (fix codacity complaints, merge conflict)                 | Work in progress? JN reviewed, suggested updates.  Merge conflict.                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements                      | CL   | XL   |    30 | NO   | CL to mark as Draft. POSTPONED temporarily                              | ON HOLD; CI tests failing; merge conflicts with master need fixing; JMC suggested fixes   |
 
-#+OPTIONS: @:
+#+OPTIONS: @:t
