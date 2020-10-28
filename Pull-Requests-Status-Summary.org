@@ -1,13 +1,16 @@
 *7 Pull Requests (excluding Draft and Chore/bump bot PRs)*
 
-| Pull | Title                                               | User | Size | Files | Pass | Waiting for                                              | Status                                                                                  |
-|------+-----------------------------------------------------+------+------+-------+------+----------------------------------------------------------+-----------------------------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5053][5053]] | Allow all depots to add sub-depots from action menu | JMC  | XS   |     4 | Yes  | CL to review.                                            | Probably ready for release.                                                             |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order            | CL   | XL   |     5 | ?    | Retrying tests (bors try). Review?                       | Ready?                                                                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5037][5037]] | Add script to download latest release               | JN   | XS   |     1 | ?    | Retrying tests (bors try). JN to fix?                    | Needs fix for Windows?                                                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                 | JN   | XL   |    14 | ?    | Retrying tests (bors try). Review?                       | Ready?                                                                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.    | JMC  | XL   |    11 | ?    | Retrying tests (bors try). MBP to review. JMC to rebase. | JMC merged with master (testing changes) and did some updates.                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside      | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates.  Merge conflict.                      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4855][4855]] | Refactor locations managements                      | CL   | XL   |    30 | NO   | CL to mark as Draft. POSTPONED temporarily               | ON HOLD; CI tests failing; merge conflicts with master need fixing; JMC suggested fixes |
+| Pull | Title                                               | User | Size | Files | Pass | Waiting for                                              | Status                                                             |
+|------+-----------------------------------------------------+------+------+-------+------+----------------------------------------------------------+--------------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5053][5053]] | Allow all depots to add sub-depots from action menu | JMC  | XS   |     4 | Yes  | CL to review.                                            | Probably ready for release.                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order            | CL   | XL   |     5 | ?    | Retrying tests (bors try). Review?                       | Ready?                                                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5037][5037]] | Add script to download latest release               | JN   | XS   |     1 | ?    | Retrying tests (bors try). JN to fix?                    | Needs fix for Windows?                                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                 | JN   | XL   |    14 | ?    | Retrying tests (bors try). Review?                       | Ready?                                                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.    | JMC  | XL   |    11 | ?    | Retrying tests (bors try). MBP to review. JMC to rebase. | JMC merged with master (testing changes) and did some updates.     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside      | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates.  Merge conflict. |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module               | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                      |
 
 #+OPTIONS: @:nil
+
+
+
