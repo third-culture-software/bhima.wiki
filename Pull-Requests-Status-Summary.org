@@ -1,5 +1,7 @@
 *9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
+NOTE: Master End2End tests are broken.  See below the table.
+
 | Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                             |
 |------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+--------------------------------------------------------------------|
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5063][5063]] | Fix inventory selection bug in stock exits                               | JMC  | XS   |     1 | Yes  | MPB to review                                            | Ready to review.                                                   |
