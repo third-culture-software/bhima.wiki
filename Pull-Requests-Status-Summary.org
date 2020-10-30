@@ -29,7 +29,7 @@ Management test:
       +10
 #+END_EXAMPLE
 
-*Does anyone remember what was the cause of this error?*
+*Does anyone remember what causes this error?*
 
 
 #+OPTIONS: @:nil
