@@ -2,21 +2,32 @@
 
 NOTE: Master End2End tests are broken (intermittent).  See below the table.
 
-| Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                             |
-|------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+--------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5064][5064]] | Feature filter lot at peremption risk                                    | CL   | M    |     8 | NO   | CL to fix tests/codacy complaints.                       | Reviewed by MBP, but tests failing.                                |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Review?                                                  | Tests pass. Ready for review?                                      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | Yes  | Review?                                                  | Tests pass. Ready to review?                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | NO   | CL to fix tests                                          | Integ test err (Get Inventories in Stock By Depot: Vitamines...)   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                                      | JN   | XL   |    14 | Yes  | Review?                                                  | Tests pass. Ready for review?                                      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.                         | JMC  | XL   |    11 | NO   | CL to review.  JMC to fix test?                          | Same test fail as master. It may need fixing first.                |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside                           | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates.  Merge conflict. |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                      |
+| Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                               |
+|------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+----------------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5064][5064]] | Feature filter lot at peremption risk                                    | CL   | M    |     8 | NO   | CL to fix tests/codacy complaints.                       | Reviewed by MBP, but tests failing.                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Review?                                                  | Tests pass. Ready for review?                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | Yes  | Review?                                                  | Tests pass. Ready to review?                                         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | NO   | CL to fix tests                                          | Integ test err (Get Inventories in Stock By Depot: Vitamines...)     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                                      | JN   | XL   |    14 | Yes  | Review?                                                  | Tests pass. Ready for review?                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.                         | JMC  | XL   |    11 | NO   | CL to review.  JMC to fix test?                          | Same test fail as master. It may need fixing first.                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside                           | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates. \\ Merge conflict. |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                        |
 
 NOTE: JMC 2020-10-30: Master seems to be broken intermittently. I updated and
 tried testing 'master' on my system (ubuntu with latest MySQL and Node). All
 pass except the end2end tests.  The test that fails is the Distribution Key
-Management test: "displays all distributions keys loaded from the database", I
+Management test: 
+
+  1) (/journal/trialbalance) API endpoint00:46
+       POST /journal/transactions posts the a transaction to general_ledger and removes it from the journal:00:46
+?00:46
+      AssertionError: expected { Object (_events, _eventsCount, ...) } to have status code 201 but got 40000:46
+      + expected - actual00:46
+?00:46
+      -40000:46
+      +201
+
+"displays all distributions keys loaded from the database", I
 thought we had dealt with that.  Does anyone remember what was the cause of
 that?
 
