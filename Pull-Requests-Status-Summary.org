@@ -18,10 +18,7 @@ tried testing 'master' on my system (ubuntu with latest MySQL and Node). All
 pass except the end2end tests.  The test that fails is the Distribution Key
 Management test: 
 
-#+BEGIN_EXAMPLE
-  Some example from a text file.
-#+END_EXAMPLE
-
+#+BEGIN_ERROR
   1) (/journal/trialbalance) API endpoint00:46
        POST /journal/transactions posts the a transaction to general_ledger and removes it from the journal:00:46
 ?00:46
@@ -30,6 +27,7 @@ Management test:
 ?00:46
       -40000:46
       +201
+#+END_ERROR
 
 "displays all distributions keys loaded from the database", I
 thought we had dealt with that.  Does anyone remember what was the cause of
