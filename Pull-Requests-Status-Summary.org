@@ -1,23 +1,24 @@
-*9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-NOTE: Master End2End tests are broken.  See below the table.
+NOTE: Master End2End tests are broken (intermittent).  See below the table.
 
 | Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                             |
 |------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+--------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5063][5063]] | Fix inventory selection bug in stock exits                               | JMC  | XS   |     1 | Yes  | MPB to review                                            | Ready to review.                                                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Review?                                                  | Test pass.  Ready for review?                                      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | Yes  | JN to review.                                            | Ready to review.                                                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5053][5053]] | Allow all depots to add sub-depots from action menu                      | JMC  | XS   |     4 | Yes  | CL to review.                                            | Ready to review.                                                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | No   | CL to fix tests                                          | Integ test err (Get Inventories in Stock By Depot: Vitamines...)   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                                      | JN   | XL   |    14 | Yes  | Review                                                   | Ready for review?                                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.                         | JMC  | XL   |    11 | No   | CL to review.  JMC to fix test?                          | Same test fail as master. It may need fixing first.                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5064][5064]] | Feature filter lot at peremption risk                                    | CL   | M    |     8 | NO   | CL to fix tests/codacy complaints.                       | Reviewed by MBP, but tests failing.                                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Review?                                                  | Tests pass. Ready for review?                                      |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | Yes  | Review?                                                  | Tests pass. Ready to review?                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | NO   | CL to fix tests                                          | Integ test err (Get Inventories in Stock By Depot: Vitamines...)   |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                                      | JN   | XL   |    14 | Yes  | Review?                                                  | Tests pass. Ready for review?                                      |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.                         | JMC  | XL   |    11 | NO   | CL to review.  JMC to fix test?                          | Same test fail as master. It may need fixing first.                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside                           | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates.  Merge conflict. |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                      |
 
-NOTE: JMC: Master seems to be broken. I updated and tried testing 'master' on
-my system (ubuntu with latest MySQL and Node). All pass except the end2end
-tests.  The test that fails is the Distribution Key Management test: "displays
-all distributions keys loaded from the database", I thought we had dealt with
-that.  Does anyone remember what was the cause of that?
+NOTE: JMC 2020-10-30: Master seems to be broken intermittently. I updated and
+tried testing 'master' on my system (ubuntu with latest MySQL and Node). All
+pass except the end2end tests.  The test that fails is the Distribution Key
+Management test: "displays all distributions keys loaded from the database", I
+thought we had dealt with that.  Does anyone remember what was the cause of
+that?
 
 #+OPTIONS: @:nil
+
