@@ -19,14 +19,14 @@ pass except the end2end tests.  The test that fails is the Distribution Key
 Management test: 
 
 #+BEGIN_EXAMPLE
-  1) (/journal/trialbalance) API endpoint00:46
-       POST /journal/transactions posts the a transaction to general_ledger and removes it from the journal:00:46
-?00:46
-      AssertionError: expected { Object (_events, _eventsCount, ...) } to have status code 201 but got 40000:46
-      + expected - actual00:46
-?00:46
-      -40000:46
-      +201
+  1) Distribution keys Management
+       displays all distributions keys loaded from the database:
+
+      AssertionError: expected 3 to equal 10
+      + expected - actual
+
+      -3
+      +10
 #+END_EXAMPLE
 
 *Does anyone remember what was the cause of this error?*
