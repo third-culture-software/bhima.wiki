@@ -1,9 +1,10 @@
-*8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 NOTE: Master End2End tests are broken.  See below the table.
 
 | Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                                       |
 |------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+------------------------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5066][5066]] | drop temporary tables in posting (fix semaphore)                         | JN   | XS   |     1 | NO   | JN to fix test.                                          | CI test err: Stock Inventory Register test                                   |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5064][5064]] | Feature filter lot at peremption risk                                    | CL   | M    |     8 | NO   | CL to fix tests/codacy complaints.                       | Reviewed by MBP, but tests failing.                                          |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Review?                                                  | Tests pass. Ready for review?                                                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | Yes  | Review?                                                  | Tests pass. Ready to review?                                                 |
@@ -13,9 +14,10 @@ NOTE: Master End2End tests are broken.  See below the table.
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside                           | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates. Merge conflict.            |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                                |
 
-NOTE: JMC 2020-10-30: Master seems to be broken. I updated and tried testing
-'master' on my system (ubuntu with latest MySQL and Node). All pass except the
-end2end tests.  The test that fails is the Distribution Key Management test:
+NOTE: JMC 2020-11-02: Master seems to be broken. I updated the 'master' branch
+and tried testing it on my system (ubuntu with latest MySQL and Node). All
+pass except the end2end tests.  The test that fails is the Distribution Key
+Management test:
 
 #+BEGIN_EXAMPLE
   1) Distribution keys Management
@@ -32,4 +34,3 @@ end2end tests.  The test that fails is the Distribution Key Management test:
 
 
 #+OPTIONS: @:nil
-
