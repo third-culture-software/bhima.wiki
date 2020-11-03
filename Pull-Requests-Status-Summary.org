@@ -1,7 +1,7 @@
 *10 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 #+ATTR_HTML: :style color:red
-/*NOTE: Master End2End tests are broken.  See below the table.*/
+NOTE: Master End2End tests are broken.  See below the table.
 
 | Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                                              | Status                                                                        |
 |------+--------------------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+-------------------------------------------------------------------------------|
