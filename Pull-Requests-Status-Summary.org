@@ -7,18 +7,23 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5075][5075]] | Add Helpdesk contact info banner                                         | JMC  | XL   |    15 | NO   | CL to review                                             | Updated for JN review. Seems to work but CI test error (Edit posting journal) |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5066][5066]] | Drop temporary tables in posting (fix semaphore)                         | JN   | XS   |     1 | NO   | JN to fix tests.                                         | CI test error (Edit posting journal)                                          |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5064][5064]] | Feature filter lot at peremption risk                                    | CL   | M    |     8 | NO   | CL to fix tests.                                         | Fixed codacy complaints. Reviewed by MBP, but tests failing (PDF renderer).   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | Yes  | Bors to release                                          | JMC reviewed.  Looks good.                                                    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5062][5062]] | fix stock inventories report cmm                                         | MBP  | XS   |     1 | ?    | Bors to release?                                         | JMC reviewed.  Looks good. JN trying bors r+ again.                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5061][5061]] | Add created_at to fix the quantity calculation in stock dataset for test | MBP  | L    |     1 | NO   | Review?                                                  | Bors r+ CI test error (Edit posting journal).  Ready to review?               |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | NO   | CL to fix tests                                          | Integ test err (Get Inventories in Stock By Depot: Vitamines...)              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order                                 | CL   | XL   |     5 | Yes  | Review?                                                  | CL fixed tests.  Ready to review?                                             |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                                      | JN   | XL   |    14 | Yes  | Review?                                                  | Tests pass. Ready for review?                                                 |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5023][5023]] | Fix migration problem with production databases.                         | JMC  | XL   |    11 | NO   | CL to review.  JMC to fix test?                          | Test fails (MySQL 8, Node 14, journal posting error, got 201 instead of 400)  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside                           | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates. Merge conflict.             |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                                 |
 
-NOTE: JMC 2020-11-02: Master still seems to be broken. I updated the 'master'
-branch and tried testing it on my system (ubuntu with latest MySQL and
-Node). All pass except the end2end tests.  The test that fails is the
-Distribution Key Management test:
+NOTE: JMC 2020-11-04: Tests in 'master' still seem to be broken. I updated the
+'master' branch and tried testing it on my system (ubuntu with latest MySQL
+and Node).  The unit tests passed, but the integration and E2E tests
+failed.  
+
+The Integration test that fails is the Edit posting journal test that we see
+in some of the current PRs (5075, 5061, 5023).
+
+The E2E test that fails is the Distribution Key Management test:
 
 #+BEGIN_EXAMPLE
   1) Distribution keys Management
@@ -31,7 +36,8 @@ Distribution Key Management test:
       +10
 #+END_EXAMPLE
 
-*Does anyone remember what causes this error?*
+I believe this is caused by the distribution keys page coming up collapsed by
+default.   I am working on this.
 
 
 #+OPTIONS: @:nil
