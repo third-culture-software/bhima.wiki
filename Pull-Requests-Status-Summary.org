@@ -6,7 +6,7 @@
 |------+----------------------------------------------------+------+------+-------+------+----------------------------------------------------------+-------------------------------------------------------------------------------|
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5080][5080]] | fix(reports): NULL recovery capacity where no data | JN   | S    |     4 | NO   | JN to fix integration error.                             | CL reviewed then JN updated. CI integration test error (Edit posting journal) |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5078][5078]] | fix(reports): prune empty balance accounts         | JN   | M    |     4 | Yes  | Reviews?                                                 | Ready for review?                                                             |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5075][5075]] | Add Helpdesk contact info banner                   | JMC  | XL   |    16 | Yes  | Bors to release                                          | Tests pass but Bors has CI test error (Edit posting journal)                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5075][5075]] | Add Helpdesk contact info banner                   | JMC  | XL   |    16 | Yes  | Release?                                                 | Tests pass but Bors has CI test error (Edit posting journal)                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5066][5066]] | Drop temporary tables in posting (fix semaphore)   | JN   | XS   |     1 | Yes  | Reviews?                                                 | JN fixed tests.                                                               |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5047][5047]] | Use confirmation date for purchase order           | CL   | XL   |     5 | Yes  | CL to update?                                            | JN reviewed and made some suggestions.                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5035][5035]] | rm CMM based on days of consumption                | JN   | XL   |    14 | NO   | JN to fix tests.                                         | CI test error (Failure in Complex vouchers test)                              |
@@ -14,13 +14,9 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module              | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                                 |
 
 
-NOTE: JMC 2020-11-04: Tests in 'master' still seem to be broken. I updated the
-'master' branch and tried testing it on my system (ubuntu with latest MySQL
-and Node).  The unit tests passed, but the integration and E2E tests
-failed.  
-
-The Integration test that fails is the Edit posting journal test that we see
-in some of the current PRs (5075, 5061, 5023).
+NOTE: JMC 2020-11-05: Tests in 'master' still seem to be broken. I updated the
+'master' branch and tried testing it on my system (ubuntu with current MySQL 8
+and Node 14).  The unit tests passed, but the E2E tests failed.
 
 The E2E test that fails is the Distribution Key Management test:
 
