@@ -1,18 +1,15 @@
-*10 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                        | User | Size | Files | Pass | Waiting for                                              | Status                                                            |
 |------+--------------------------------------------------------------+------+------+-------+------+----------------------------------------------------------+-------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5107][5107]] | fix(build) ensure that the manifest is correctly parsed      | JN   | XS   |     1 | Yes  | JMC reviewed/approved. Ready for release?                | New PR.                                                           |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5106][5106]] | receipt component stock movements                            | JN   | XL   |     6 | Yes  | JN to request review?                                    | New PR.  Ready to review?                                         |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5104][5104]] | bug(Out Stock)                                               | CL   | XS   |     2 | Yes  | MBP to review.                                           | JMC reviewed.                                                     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5113][5113]] | implement stock changes report                               | JN   | XL   |    12 | Yes  | Review?                                                  | New PR.                                                           |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5106][5106]] | receipt component stock movements                            | JN   | XL   |     6 | Yes  | CL to review                                             | New PR.                                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5103][5103]] | refactor(stock): improve find modals                         | JN   | XL   |     7 | Yes  | MBP to review.                                           | New PR.                                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5102][5102]] | refactor(stock): entry from purchase                         | JN   | M    |     3 | Yes  | CL to review.                                            | New PR.                                                           |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5100][5100]] | fix(stock): make adjustments one HTTP request                | JN   | XL   |     6 | Yes? | MBP to re-review.  (Codacy review seems hung.)           | JN updated. MBP & JMC reviewed, made suggestions.                 |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5096][5096]] | Feat: add multiple account report link to account references | JN   | XL   |    18 | Yes  | Ready for release?                                       | MBP reviewed                                                      |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5096][5096]] | Feat: add multiple account report link to account references | JN   | XL   |    18 | Yes  | MPB to double-check and merge if ready                   | MBP reviewed                                                      |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5091][5091]] | fix(bhFindEmployee): make search work                        | JN   | S    |     5 | Yes  | CL to review                                             | Ready for review.                                                 |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4934][4934]] | Get starting with typescript in the serverside               | MBP  | XL   |    25 | NO   | MBP to update? (fix codacity complaints, merge conflict) | Work in progress? JN reviewed, suggested updates. Merge conflict. |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                        | JL   | XL   |    30 | NO   | JN to continue work on it, fix merge conflicts, etc      | Needs to be merged with master and completed.                     |
-
 
 
 #+OPTIONS: @:nil
