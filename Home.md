@@ -6,7 +6,7 @@ Resources for Contributors:
 
 Resources for Developers:
  1. [Pull Requests Status Summary](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Pull-Requests-Status-Summary)
- 2. [Notes on BHIMA Software Releases and Migrations for Production Sites](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Releases-and-Migration-Notes)
+ 2. [Notes on BHIMA Software Releases and Migrations](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Releases-and-Migration-Notes)
 
 Resources for Designs:
  1. [CRUD APIs](https://github.com/IMA-WorldHealth/bhima-2.X/wiki/Design:-Server-CRUD-APIs)
