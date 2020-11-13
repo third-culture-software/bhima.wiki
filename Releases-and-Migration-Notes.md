@@ -74,9 +74,24 @@ updated so that the BHIMA test environment gets those changes for testing
 purposes.  However, it is also necessary to add new changes to the database in
 the migration file:
 
-- server/models/migrations/next/migrate.sql
+- `server/models/migrations/next/migrate.sql`
 
 The purpose of the SQL commands in this file is to capture the database
 changes that need to be applied to all production sites (when they eventually
-get upgraded).
+get upgraded). 
+
+When testing the changes with data from a production site, the migration files
+will be used.  The process is as follows:
+- Download the current SQL database data from the production site
+- Install the new data on the database server being used in the testing
+- Edit the `.env` file to set the environment variable DB_NAME to the desired
+  site database name
+- Run 'yarn migrate' to produce a local file `migrate-<site>.sql` file
+  containing the migration commands (from `next/migrate.sql`)
+  NOTE:
+  - In the past, all files in this directory ending in `.sql` would be
+    included in 'yarn migrate'.  This has changed (2020-11-11 in PR 5101) to
+    include this specific files and any files that match
+    `migrate-<site>.sql`), where <site> is the DB_NAME for the desired
+    production site.
 
