@@ -2,7 +2,7 @@ This document gives an overview of BHIMA software releases and migrations
 
 **Basics**
 
-The BHIMA sofware operates on two types of installations (or "sites" or
+The BHIMA software operates on two types of installations (or "sites" or
 "environment"): (1) production sites, and (2) test sites.
 
 In most cases the BHIMA software that is installed on production servers is
@@ -19,7 +19,7 @@ As part of the normal development process for the BHIMA software, whenever a
 set of changes is complete and tested, a *release* is created.  A *release* is
 defined as a set of the software parts of the BHIMA software that has been tested
 and verified that it works consistently in the test site.  Releases have a
-release number such as 16.1.1.
+release name/number such as `v1.16.0`.
 
 A release generally includes bug fixes, new features, improved work-flows, and
 documentation.  Once a release has been made, it is usually installed on each
@@ -80,28 +80,42 @@ The purpose of the SQL commands in this file is to capture the database
 changes that need to be applied to all production sites (when they eventually
 get upgraded). 
 
+When a BHIMA software release is completed, the migration files will be moved
+into the directory for that specific release, e.g.:
+- `server/models/migrations/v1.15.0-v1.16.0/`
+and the `server/models/migrations/migrate.sql` file will be emptied, preparing
+for the next round of updates.
+
+**Migrating Test Environents for Production sites**
+
 When testing the changes with data from a production site, the migration files
 will be used.  The process is as follows:
 - Download the current SQL database data from the production site
 - Install the new data on the database server being used in the testing
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
-  site database name (eg, 'imck' for IMCK).
+  site database name (e.g., 'imck' for IMCK).
 - Run `yarn migrate` to produce a local file `migrate-<site>.sql` file
   containing the migration commands (from
   `server/models/migrations/migrate.sql`).  NOTE:
   - In the past, all files in this directory ending in `.sql` would be
     included in 'yarn migrate'.  This has changed (2020-11-11 in PR 5101) to
-    include this specific files and any files that match
+    include this specific file and any files that match
     `server/models/migrations/migrate-<site>.sql`), where <site> is the
     DB_NAME for the desired production site.  This change allows site-specific
-    migration database changes.
+    migration database changes.  Also note that the site-specific migration
+    file will be inserted into the local version AFTER the basic `migrate.sql`
+    file is included.
 - Execute these commands with your database server to update the site-specific
   test database to reflect the changes since the last release.
 
-When a BHIMA software release is completed, the migration files will be moved
-into the directory for that specific release, eg:
-- `server/models/migrations/v1.15.0-v1.16.0/`
-and the `server/models/migrations/migrate.sql` file will be emptied, preparing
-for the next round of updates.
+***Migrating Production Sites***
 
+Once a release has occured, production sites can be upgraded by replacing the
+BHIMA software with the new version and the migrating the database.
+
+First, the changes in the `migration.sql` in the release directory
+(e.g. `server/models/migrations/v1.15.0-v1.16.0/`) should be executed via the
+production sites database server to update the production site database.  Then
+any site-specific migration files in that directory (which include the database
+name of that site) should be executed as well.
 
