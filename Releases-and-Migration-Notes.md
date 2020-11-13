@@ -82,7 +82,9 @@ get upgraded with the **next** release).
 
 When a BHIMA software release is completed, the migration files will be moved
 into the directory for that specific release, e.g.:
+
 - `server/models/migrations/v1.15.0-v1.16.0/`
+
 and the `server/models/migrations/migrate.sql` file will be emptied, preparing
 for the next round of updates.
 
