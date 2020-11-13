@@ -85,13 +85,23 @@ will be used.  The process is as follows:
 - Download the current SQL database data from the production site
 - Install the new data on the database server being used in the testing
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
-  site database name
+  site database name (eg, 'imck' for IMCK).
 - Run 'yarn migrate' to produce a local file `migrate-<site>.sql` file
-  containing the migration commands (from `next/migrate.sql`)
-  NOTE:
+  containing the migration commands (from
+  `server/models/migrations/migrate.sql`).  NOTE:
   - In the past, all files in this directory ending in `.sql` would be
     included in 'yarn migrate'.  This has changed (2020-11-11 in PR 5101) to
     include this specific files and any files that match
-    `migrate-<site>.sql`), where <site> is the DB_NAME for the desired
-    production site.
+    `server/models/migrations/migrate-<site>.sql`), where <site> is the
+    DB_NAME for the desired production site.  This change allows site-specific
+    migration database changes.
+- Execute these commands with your database server to update the site-specific
+  test database to reflect the changes since the last release.
+
+When a BHIMA software release is completed, the migration files will be moved
+into the directory for that specific release, eg:
+- `server/models/migrations/v1.15.0-v1.16.0/`
+and the `server/models/migrations/migrate.sql` file will be emptied, preparing
+for the next round of updates.
+
 
