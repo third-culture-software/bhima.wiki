@@ -86,7 +86,7 @@ will be used.  The process is as follows:
 - Install the new data on the database server being used in the testing
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
   site database name (eg, 'imck' for IMCK).
-- Run 'yarn migrate' to produce a local file `migrate-<site>.sql` file
+- Run '`yarn migrate`' to produce a local file `migrate-<site>.sql` file
   containing the migration commands (from
   `server/models/migrations/migrate.sql`).  NOTE:
   - In the past, all files in this directory ending in `.sql` would be
