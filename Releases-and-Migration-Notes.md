@@ -50,7 +50,7 @@ in these files:
 Key files are:
 
 - `server/models/schema.sql` - Defines the database tables for the BHIMA installations
-- `server/models/bhima.sql` - Adds data to the tables for basic BHIMA operations, menus, etc
+- `server/models/bhima.sql` - Adds data to the tables for basic BHIMA common operations, menus, etc
 
 The other files create functions and set up the database properly.
 
