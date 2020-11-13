@@ -78,7 +78,7 @@ the migration file:
 
 The purpose of the SQL commands in this file is to capture the database
 changes that need to be applied to all production sites (when they eventually
-get upgraded). 
+get upgraded with the **next** release). 
 
 When a BHIMA software release is completed, the migration files will be moved
 into the directory for that specific release, e.g.:
