@@ -92,8 +92,10 @@ for the next round of updates.
 
 When testing the changes with data from a production site, the migration files
 will be used.  The process is as follows:
-- Download the current SQL database data from the production site
+- Download the current SQL database data from the production site *(TODO: Add
+  command and link to the script here.)*
 - Install the new data on the database server being used in the testing
+  *(TODO: Add command and link to the script here.)*
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
   site database name (e.g., 'imck' for IMCK).
 - Run `yarn migrate` to produce a local file `migrate-<site>.sql` file
