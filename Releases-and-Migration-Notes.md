@@ -45,24 +45,24 @@ files are structured.
 The BHIMA files defining the basic tables and data for the BHIMA software are
 in these files:
 
-- server/models/*.sql
+- `server/models/*.sql`
 
 Key files are:
 
-- server/models/schema.sql - Defines the database tables for the BHIMA installations
-- server/models/bhima.sql - Adds data to the tables for basic BHIMA operations, menus, etc
+- `server/models/schema.sql` - Defines the database tables for the BHIMA installations
+- `server/models/bhima.sql` - Adds data to the tables for basic BHIMA operations, menus, etc
 
 The other files create functions and set up the database properly.
 
-Note that the the `schema.sql` and `bhima.sql` are are only used to create the
-database data in BHIMA test environment or when creating a new production
-site. They are not used directly when migrating a production site (since they
-would destroy any existing data).
+Note that the the `schema.sql` and `bhima.sql` files are are only used to
+create the database data in BHIMA test environment or when creating a new
+production site. They are not used directly when migrating a production site
+(since they would destroy any existing data).
 
-However, the two files `schema.sql` and `bhima.sql` are used when creating the
-BHIMA test environment database.  Whenever we update the BHIMA test
-environment, the database data is completely created from scratch.  Note that
-this means that *migrations* (as described below) do not apply to the
+However, the two files `schema.sql` and `bhima.sql` files are used when
+creating the BHIMA test environment database.  Whenever we update the BHIMA
+test environment, the database data is completely created from scratch.  Note
+that this means that *migrations* (as described below) do not apply to the
 BHIMA test site.
 
 **Migrations**
@@ -76,7 +76,7 @@ the migration file:
 
 - server/models/migrations/next/migrate.sql
 
-The purpose of the SQL commands in this file is to capture the database changes
-that need to be applied to all production sites (when they eventually get
-upgraded). 
+The purpose of the SQL commands in this file is to capture the database
+changes that need to be applied to all production sites (when they eventually
+get upgraded).
 
