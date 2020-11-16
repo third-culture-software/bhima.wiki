@@ -103,7 +103,8 @@ mysqldump -u $USER -p$PASS $DATABASE --compress --add-drop-database --add-drop-t
 mysql -u $USER -p$PASS $DATABASE < production.sql
 ```
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
-  site database name (e.g., 'imck' for IMCK).
+  site database name (e.g., 'imck' for IMCK).  Alternatively, pass the
+  `DB_NAME` environmental variable in the call to `yarn migrate` as follows: `DB_NAME=$DATABASE yarn migrate`.
 - Run `yarn migrate` to produce a local file `migrate-<site>.sql` file
   containing the migration commands (from
   `server/models/migrations/migrate.sql`).  NOTE:
