@@ -93,15 +93,15 @@ for the next round of updates.
 When testing the changes with data from a production site, the migration files
 will be used.  The process is as follows:
 - Export the current SQL database data from the production site.  It is important to dump binary data as a hex (`--hex-blob`) and to preserve the functions/triggers/stored procedures (`--routines`).  Once this data has been exported, it should be built locally to run the migration script on.
-```sh
-mysqldump -u $USER -p$PASS $DATABASE --compress --add-drop-database --add-drop-table \
-   --single-transaction --hex-blob --complete-insert \
-   --disable-keys --quick --routines > production.sql
-```
+  ```sh
+  mysqldump -u $USER -p$PASS $DATABASE --compress --add-drop-database --add-drop-table \
+     --single-transaction --hex-blob --complete-insert \
+     --disable-keys --quick --routines > production.sql
+   ```
 - Install the new data on the database server being used in the testing
-```sh
-mysql -u $USER -p$PASS $DATABASE < production.sql
-```
+  ```sh
+  mysql -u $USER -p$PASS $DATABASE < production.sql
+  ```
 - Edit the `.env` file to set the environment variable DB_NAME to the desired
   site database name (e.g., 'imck' for IMCK).  Alternatively, pass the
   `DB_NAME` environmental variable in the call to `yarn migrate` as follows: `DB_NAME=$DATABASE yarn migrate`.
