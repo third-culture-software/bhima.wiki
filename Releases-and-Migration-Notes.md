@@ -34,7 +34,7 @@ setup of database tables and basic configuration data is the same for all
 installations, but each production site will have differences such as data
 about known users, patients, stock inventories, etc.  So the process of
 updating the database for each production site will be somewhat
-different. Since we do not want to loose the data that the site already has
+different. Since we do not want to lose the data that the site already has
 about its local configuration, we use *migrations*.
 
 Before describing migrations, it is useful to review how the database SQL
