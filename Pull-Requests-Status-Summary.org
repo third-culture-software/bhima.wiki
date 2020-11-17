@@ -1,9 +1,10 @@
-*12 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*13 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 *NOTE: All tests are failing due to some global issue.  Most with E2E test fail: Stock Inventory Registry*
 
 | Pull | Title                                                  | User | Size | Files | Pass | Waiting for                           | Status                                                                                 |
 |------+--------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5124][5124]] | Fixed bugs in editing of user roles                    | JMC  | ?    |     3 | NO   | JN to review                          | New PR                                                                                 |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5122][5122]] | improvement(Break Even Report)                         | CL   | ?    |     2 | NO   | JN to review                          | New PR                                                                                 |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5121][5121]] | improvement(Stocks lots page)                          | CL   | ?    |     2 | NO   | JN to review                          | JMC reviewed.                                                                          |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5120][5120]] | Fix stockImport procedure                              | MBP  | ?    |     6 | NO   | MPB to update, fix integration test   | JN, JMC reviewed, made suggestions.                                                    |
