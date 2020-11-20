@@ -1,10 +1,12 @@
-*16 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*18 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 *NOTE: All tests are failing due to a global issue with old dates.  Most with E2E test fail: Stock Inventory Registry*
 
 | Pull | Title                                                     | User | Size | Files | Pass | Waiting for                           | Status                                                                                 |
 |------+-----------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5131][5131]] | Fix missing i18t tokens                                   | JMC  | ?    |     6 | NO   | MBP to reviw                          | New release                                                                            |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5135][5135]] | Minor improvements to migration SQL script                | JMC  | ?    |     1 | NO   | JN to review, release                 | New PR                                                                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5134][5134]] | Fix test use date dynamically                             | CL   | ?    |    16 | Yes  | CL to update?                         | JN reviewed, suggested changes.  JMC reviewed.                                         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5131][5131]] | Fix missing i18t tokens                                   | JMC  | ?    |     6 | NO   | Ready for release                     | MBP reviewed, found issues. JMC fixed an issue; unclear he found others.               |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5130][5130]] | Fix calculation and status about expired and at risk lots | MBP  | ?    |     5 | NO   | JN, JMC to review                     | Ready for review (for issue 4834)                                                      |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5129][5129]] | Fix typo report name 'System Usage Statistics'            | JMC  | ?    |     3 | NO   | Ready for release                     | MBP reviewed                                                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5124][5124]] | Fixed bugs in editing of user roles                       | JMC  | ?    |     3 | NO   | JN to review                          | New PR                                                                                 |
@@ -20,7 +22,6 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5096][5096]] | Add multiple account report link to account references    | JN   | XL   |    18 | NO   | Ready for release?                    | MBP reviewed.                                                                          |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5091][5091]] | fix(bhFindEmployee): make search work                     | JN   | S    |     5 | NO   | Ready for release?                    | CL reviewed.                                                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                     | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed.                                          |
-
 
 
 #+OPTIONS: @:nil
