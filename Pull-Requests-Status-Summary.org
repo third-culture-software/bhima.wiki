@@ -1,8 +1,7 @@
-*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                   | User | Size | Files | Pass | Waiting for                               | Status                                                              |
 |------+-----------------------------------------+------+------+-------+------+-------------------------------------------+---------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5142][5142]] | Fix french typo in cashbox (issue 5126) | MBP  | S    |     1 | Yes  | JMC to review                             | New PR                                                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5141][5141]] | Add documentation on debtor groups      | JN   | M    |     4 | Yes  | JMC to review                             | New PR                                                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5121][5121]] | improvement(Stocks lots page)           | CL   | S    |     2 | NO   | CL to update?                             | JMC reviewed, made small suggestions. JN reviewed. Bors try worked. |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5118][5118]] | Feature dashboard stock                 | CL   | XL   |    20 | NO   | CL to update, fix merge conflict & tests. | MBP, JMC, JN reviewed, made suggestions.                            |
