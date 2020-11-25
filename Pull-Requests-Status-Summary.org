@@ -1,11 +1,13 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*6 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                   | User | Size | Files | Pass | Waiting for                               | Status                                                              |
-|------+-----------------------------------------+------+------+-------+------+-------------------------------------------+---------------------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5141][5141]] | Add documentation on debtor groups      | JN   | M    |     4 | Yes  | JMC to review                             | New PR                                                              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5121][5121]] | improvement(Stocks lots page)           | CL   | S    |     2 | NO   | CL to update?                             | JMC reviewed, made small suggestions. JN reviewed. Bors try worked. |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5118][5118]] | Feature dashboard stock                 | CL   | XL   |    20 | NO   | CL to update, fix merge conflict & tests. | MBP, JMC, JN reviewed, made suggestions.                            |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc     | Needs to be merged with master and completed.                       |
+| Pull | Title                                       | User | Size | Files | Pass | Waiting for                              | Status                                                               |
+|------+---------------------------------------------+------+------+-------+------+------------------------------------------+----------------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5145][5145]] | Standardize report names to use underscores | JMC  | XL   |    30 | NO   | JMC to clean up code for hound           | New PR.  Work in progress, do not merge: hound complains, tests fail |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5143][5143]] | Fix stock performance issues                | JN   | L    |     9 | NO   | JN to update, request reviews            | New PR, hound not happy                                              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5141][5141]] | Add documentation on debtor groups          | JN   | M    |     4 | Yes  | JMC to review                            | New PR                                                               |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5121][5121]] | improvement(Stocks lots page)               | CL   | S    |     2 | NO   | CL to update?                            | JMC reviewed, made small suggestions. JN reviewed. Bors try worked.  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5118][5118]] | Feature dashboard stock                     | CL   | XL   |    20 | NO   | CL to update, fix merge conflict & tests | MBP, JMC, JN reviewed, made suggestions.                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module       | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc    | Needs to be merged with master and completed.                        |
 
 
 #+OPTIONS: @:nil
