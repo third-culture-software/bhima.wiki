@@ -1,13 +1,11 @@
-*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                             | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+---------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5155][5155]] | clean up wkhtmltopdf references                   | JN   |      |    21 | Yes  | MBP to review                         | Ready for review                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5151][5151]] | Add option to display negative quantities         | MBP  | ?    |     5 | Yes  | JMC to review/suggest fixes           | JN reviewed                                   |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5143][5143]] | Fix stock performance issues                      | JN   | L    |     9 | Yes  | MBP, JMC to review                    | Ready for review                              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5141][5141]] | Add documentation on debtor groups                | JN   | M    |     4 | Yes  | JN to fix typo, release               | JMC reviewed again, spotted one typo.         |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module             | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
-
 
 #+OPTIONS: @:nil
 #+ATTR_HTML: :style color:red
