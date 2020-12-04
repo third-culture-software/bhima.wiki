@@ -1,15 +1,7 @@
-*9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*1 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                              | User | Size | Files | Pass | Waiting for                           | Status                                                |
 |------+----------------------------------------------------+------+------+-------+------+---------------------------------------+-------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5197][5197]] | fix(depots): store depot uuid in URL               | JN   |      |     2 | Yes  | JN to release                         | JMC reviewed                                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5196][5196]] | fix(stock): update dashboard variable names        | JN   |      |     1 | Yes  | JN to release                         | JMC reviewed                                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5191][5191]] | fix(cash): filter correctly on patient debtor_uuid | JN   |      |     1 | Yes  | JN to release?                        | JMC reviewed; made small cosmetic suggestion.         |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5190][5190]] | fix(lots): edit modal min size                     | JN   |      |     1 | Yes  | JN to release?                        | JMC reviewed                                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5178][5178]] | fix(reports): use serviceUuid instead of serviceId | JN   |      |     1 | Yes  | JN to release                         | JMC reviewed (retracted bogus cosmetic suggestion)    |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5176][5176]] | fix: sort the stock inventories by CMM vars        | JN   |      |     1 | Yes  | JN to release                         | JMC retested; works great!                            |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5167][5167]] | fix(stock): order stock sheet properly             | JN   |      |     3 | Yes  | JN to fix/update                      | JMC reviewed suggested updates.                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5151][5151]] | Add option to display negative quantities          | MBP  |      |     5 | Yes  | More discussion about other fixes     | JN reviewed, JMC to review                            |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module              | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed.         |
 
 #+OPTIONS: @:nil
