@@ -1,9 +1,14 @@
-*1 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                     | User | Size | Files | Pass | Waiting for                           | Status                                        |
-|------+-------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5203][5203]] | fix: remove old bin before archive upload | JN   |      |     1 | Yes  | Review?  Ready for release?           | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module     | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
+| Pull | Title                                           | User | Size | Files | Pass | Waiting for                           | Status                                        |
+|------+-------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5212][5212]] | fix(reports): updates vars in stock exp. report | JN   |      |     1 | Yes  | MBP to review                         | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5211][5211]] | fix(employees): restore locked employee filter  | JN   |      |     5 | Yes  | CL to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5209][5209]] | weekend config w/ bhCheckboxTree                | JN   |      |     2 | Yes  | CL to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module           | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
+
+
+
 
 #+OPTIONS: @:nil
 #+ATTR_HTML: :style color:red
