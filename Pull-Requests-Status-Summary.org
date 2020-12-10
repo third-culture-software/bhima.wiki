@@ -1,11 +1,12 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                 | User | Size | Files | Pass | Waiting for                           | Status                                        |
-|------+---------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5223][5223]] | Fix function to merge patients        | JMC  |      |     1 | Yes  | JN to review                          | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5222][5222]] | Link users from role management       | JN   |      |    12 | Yes  | JN to release?                        | JMC reviewed                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5212][5212]] | Updates vars in stock exp. report     | JN   |      |     1 | Yes  | MBP to review                         | JN updated                                    |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
+| Pull | Title                                                | User | Size | Files | Pass | Waiting for                           | Status                                        |
+|------+------------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5231][5231]] | Fix bug in server /patient/duplicates query function | JMC  |      |     1 | Yes  | CL to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months              | JN   |      |    10 | No   | JN to fix tests                       | DO NOT MERGE                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5224][5224]] | Fix: articles in stock excel export options          | JN   |      |     7 | Yes  | MBP to review                         | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5212][5212]] | Updates vars in stock exp. report                    | JN   |      |     1 | Yes  | MBP to review                         | JN updated                                    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
 
 
 #+OPTIONS: @:nil
