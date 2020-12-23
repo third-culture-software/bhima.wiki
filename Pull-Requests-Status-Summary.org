@@ -2,7 +2,7 @@
 
 | Pull | Title                                       | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+---------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5248][5248]] | Improve patient finding functionality       | JMC  |      |    14 | Yes? | JN to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5248][5248]] | Improve patient finding functionality       | JMC  |      |    14 | Yes  | JN to review                          | Refactored with help from JN, debugged.       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report   | MBP  |      |     1 | Yes  | Request review?                       | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5241][5241]] | Improve add employee reference              | CL   |      |     3 | Yes  | CL to update                          | JN reviewed, made suggestions.                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5240][5240]] | fix(reports): properly exchange cash report | JN   |      |     2 | Yes  | JN to fix report                      | CL reviewed.                                  |
