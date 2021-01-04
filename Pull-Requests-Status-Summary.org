@@ -2,10 +2,10 @@
 
 | Pull | Title                                              | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+----------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5268][5268]] | fix(stock): refresh inventory adjustment on submit | JN   |      |     1 | Yes  | MBP to review                         | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5268][5268]] | fix(stock): refresh inventory adjustment on submit | JN   |      |     1 | Yes  | MBP to review                         | New PR.   JMC reviewed/approved.              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5267][5267]] | fix(stock-movements): filter by "today" by default | JN   |      |     3 | Yes  | CL to review                          | New PR (rebased)                              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5264][5264]] | add "last_login" functionality                     | JN   |      |     7 | Yes  | MBP to review                         | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5248][5248]] | Improve patient finding functionality              | JMC  |      |    14 | Yes  | JMC/JN to update                      | JN reviewed, made suggestions.                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5264][5264]] | add "last_login" functionality                     | JN   |      |     7 | Yes  | MBP to review                         | New PR.   JMC reviewed/approved               |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5248][5248]] | Improve patient finding functionality              | JMC  |      |    14 | Yes  | JN to re-review/fix UI?               | JN reviewed, made suggestions, JMC updated.   |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report          | MBP  |      |     1 | Yes  | Request review?                       | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5241][5241]] | Improve add employee reference                     | CL   |      |     3 | Yes  | CL to update                          | JN reviewed, made suggestions.                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5240][5240]] | fix(reports): properly exchange cash report        | JN   |      |     2 | Yes  | JN to fix report                      | CL reviewed.                                  |
