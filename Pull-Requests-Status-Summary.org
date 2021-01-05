@@ -1,7 +1,8 @@
-*9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*10 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                              | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+----------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5269][5269]] | Fix issue with upload directories                  | JMC  |      |     1 | No   | JN to review                          | New PR. Integration test to upload logo fails |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5268][5268]] | fix(stock): refresh inventory adjustment on submit | JN   |      |     1 | Yes  | MBP to review                         | New PR.   JMC reviewed/approved.              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5267][5267]] | fix(stock-movements): filter by "today" by default | JN   |      |     3 | Yes  | CL to review                          | New PR (rebased)                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5264][5264]] | add "last_login" functionality                     | JN   |      |     7 | Yes  | MBP to review                         | New PR.   JMC reviewed/approved               |
