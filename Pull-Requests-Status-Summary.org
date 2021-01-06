@@ -2,7 +2,7 @@
 
 | Pull | Title                                       | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+---------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5271][5271]] | Added better explanation of UPLOAD_DIR      | JMC  |      |     1 | Yes  | JN to review/release                  | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5271][5271]] | Add better explanation of UPLOAD_DIR        | JMC  |      |     1 | Yes  | JN to review/release                  | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5248][5248]] | Improve patient finding functionality       | JMC  |      |    14 | Yes  | JN to re-review/fix UI?               | JN reviewed, made suggestions, JMC updated.   |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report   | MBP  |      |     1 | Yes  | Request review?                       | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5241][5241]] | Improve add employee reference              | CL   |      |     3 | Yes  | CL to update                          | JN reviewed, made suggestions.                |
