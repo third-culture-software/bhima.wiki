@@ -1,15 +1,16 @@
-*9 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*10 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                      | User    | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+------------------------------------------------------------+---------+------+-------+------+---------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5286][5286]] | Add description and dhis2_uid to depot table               | JMC     |      |     7 | NO   | JN to review, help debug failing test | New PR, CI Integration test fails             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | feat: add ignore reversed record to vouchers               | JN      |      |     7 | Yes  | MBP to review                         | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5283][5283]] | Allow multi depot stock sheet report                       | JMC     |      |     5 | Yes  | CL to review                          | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5281][5281]] | add difference column to inventory adjustment              | Buzunda |      |     4 | Yes  | Review                                | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5281][5281]] | add difference column to inventory adjustment              | Buzunda |      |     4 | Yes  | Buzunda to update                     | JMC reviewed, suggested changes               |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5280][5280]] | Cache entry date, expiration date, and tags in lots search | JMC     |      |     2 | Yes  | JN to review                          | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5279][5279]] | Moved tags to end of lots search form                      | JMC     |      |     1 | Yes  | JN to review                          | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5275][5275]] | Add default patient discharge types                        | JMC     |      |     1 | Yes  | CL to review                          | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report                  | MBP     |      |     1 | Yes  | Request review?                       | New PR                                        |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5240][5240]] | fix(reports): properly exchange cash report                | JN      |      |     2 | Yes  | JN to fix report                      | CL reviewed.                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months                    | JN      |      |    10 | No   | JN to fix tests, MBP to review        | DO NOT MERGE                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months                    | JN      |      |    10 | No   | JN to fix tests, MBP to review        | JN updated Jan 12. DO NOT MERGE               |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                      | JL      | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
 
 
