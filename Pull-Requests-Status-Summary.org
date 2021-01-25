@@ -1,13 +1,16 @@
-*7 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                       | User | Size | Files | Pass | Waiting for                           | Status                                        |
-|------+---------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5307][5307]] | Enable merging lots                         | JMC  |      |    16 | Yes  | Preliminary review by JN              | New release; Do Not Merge                     |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5306][5306]] | Test: add jenkinsfile                       | JN   |      |     1 | NO   | JN to update                          | Work in progress; tests failing               |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers      | JN   |      |     7 | Yes  | MBP to re-review                      | MBP reviewed, JN made updates 2021-01-21      |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report   | MBP  |      |     1 | Yes  | Request review?                       | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5240][5240]] | Fix(reports): properly exchange cash report | JN   |      |     2 | Yes  | JN to update? MBP to re-review?       | JN updated again 2021-01-21                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months     | JN   |      |    10 | Yes  | JN to update?                         | MBP reviewed, made suggestions                |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module       | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
+| Pull | Title                                               | User    | Size | Files | Pass | Waiting for                           | Status                                                         |
+|------+-----------------------------------------------------+---------+------+-------+------+---------------------------------------+----------------------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5312][5312]] | Update karma to latest version                      | JN      |      |     3 | Yes  | JMC to review                         | New PR                                                         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5308][5308]] | test: add missing unit tests for bhSubmit directive | Buzunda |      |     2 | Yes  | Buzunda to update                     | JN reviewed, made suggestions                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5307][5307]] | Enable merging lots                                 | JMC     |      |    16 | Yes  | Re-review by JN                       | JN reviewed and JMC updated; Do Not Merge. Tests being written |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers              | JN      |      |     7 | Yes  | MBP to re-review                      | MBP reviewed, JN made updates 2021-01-21                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5244][5244]] | Use of enterprise currency in cash report           | MBP     |      |     1 | Yes  | MBP to review                         | Updated by JN 2021-01-21                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5240][5240]] | Fix(reports): properly exchange cash report         | JN      |      |     2 | Yes  | MBP to re-review                      | JN updated again 2021-01-21                                    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months             | JN      |      |    10 | Yes  | JN to update?                         | MBP reviewed, made suggestions                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module               | JL      | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed.                  |
+
+
 
 #+ATTR_HTML: :style color:red
