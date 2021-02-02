@@ -1,8 +1,9 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                   | User | Size | Files | Pass | Waiting for                           | Status                                        |
 |------+-----------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5317][5317]] | Add option to view AMC calcs            | JN   |      |    12 | Yes  | JN to update                          | MBP reviewed. JMC retested.  DO NOT MERGE     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5335][5335]] | Stock wording fixes                     | JMC  |      |    16 | Yes  | JN to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5334][5334]] | default filter on depot for movements   | JN   |      |     1 | No   | JN to fix Codacity test               | JMC reviewed; looks good.                     |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers  | JN   |      |    14 | Yes  | MBP to re-review                      | JN made updates 2021-01-26                    |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5226][5226]] | Lifetime calculation in days not months | JN   |      |    13 | Yes  | JN to update?                         | MBP reviewed, made suggestions                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
