@@ -1,14 +1,28 @@
 *8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                           | User | Size | Files | Pass | Waiting for                           | Status                                        |
-|------+-------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5372][5372]] | Rework stock_movement_status calculation        | JN   |      |    14 | NO   | JN to update                          | New PR; DO NOT MERGE                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5357][5357]] | fix(inventory): remove avg_consumption column   | JN   |      |     8 | Yes  | Review?                               | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                       | JN   |      |     6 | Yes  | JN to update? / release?              | JMC reviewed.                                 |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5345][5345]] | Stock exit report whitespace                    | JMC  |      |     6 | Yes  | CL to review, team decision           | JN, MBP reviewed.                             |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5342][5342]] | Remove stock entry search range in search modal | JN   |      |     8 | Yes  | JN to do minor fixes                  | JMC reviewed                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5341][5341]] | Refactor: Stock Management                      | JN   |      |    30 | Yes  | Automatic; no action needed.          | DO NOT MERGE                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers          | JN   |      |    14 | Yes  | MBP to re-review?                     | JN made updates 2021-02-01                    |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module           | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
+| Pull | Title                                                         | User | Size | Files | Pass | Waiting for                           | Status                                        |
+|------+---------------------------------------------------------------+------+------+-------+------+---------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5387][5387]] | Add stock entry typeahead support for selecting existing lots | JMC  |      |    17 | Yes  | JN to review                          | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5372][5372]] | Rework stock_movement_status calculation                      | JN   |      |    23 | NO   | JN to update                          | New PR; DO NOT MERGE                          |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5357][5357]] | fix(inventory): remove avg_consumption column                 | JN   |      |     8 | Yes  | Review?                               | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                                     | JN   |      |     6 | Yes  | JN to update? / release?              | JMC reviewed.                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5345][5345]] | Stock exit report whitespace                                  | JMC  |      |     6 | Yes  | CL to review, team decision           | JN, MBP reviewed.                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5342][5342]] | Remove stock entry search range in search modal               | JN   |      |     8 | Yes  | JN to do minor fixes                  | JMC reviewed                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5341][5341]] | Refactor: Stock Management                                    | JN   |      |    30 | Yes  | Automatic; no action needed.          | DO NOT MERGE                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers                        | JN   |      |    14 | Yes  | MBP to re-review?                     | JN made updates 2021-02-01                    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                         | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed. |
 
 #+ATTR_HTML: :style color:red
+
+9 Pull Requests
+
+| Pull | Title                                                            | User | Size | Files | Pass | Waiting for | Status                         |
+|------+------------------------------------------------------------------+------+------+-------+------+-------------+--------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5372][5372]] | Rework stock_movement_status calculation                         | JN   |      |    23 |      |             | Labels: Do Not Merge, Stock    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5357][5357]] | fix(inventory): remove avg_consumption column                    | JN   |      |     8 |      |             | Labels: Stock                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                                        | JN   |      |     6 |      |             | Labels: Bug Fix, tests         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5345][5345]] | Stock exit report whitespace                                     | JMC  |      |     6 |      |             |                                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5342][5342]] | refactor(stock): remove stock entry search range in search modal | JN   |      |     8 |      |             |                                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5341][5341]] | Refactor: Stock Management                                       | JN   |      |    30 |      |             | Labels: Do Not Merge, Stock    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | feat: add ignore reversed record to vouchers                     | JN   |      |    14 |      |             | Labels: Feature Request        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                            | JL   | XL   |    30 |      |             | Labels: Stock                  |
