@@ -1,7 +1,8 @@
-*7 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                             | User | Size | Files | Pass | Waiting for                           | Status                                         |
 |------+---------------------------------------------------+------+------+-------+------+---------------------------------------+------------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5412][5412]] | Extend date picker to support disabling           | JMC  |      |     4 | Yes  | JN to review                          | New PR                                         |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5402][5402]] | Add link to fiche de stock from articles in stock | JN   |      |    30 | Yes  | Review?                               | New PR; DO NOT MERGE                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5396][5396]] | Automatically merge duplicate lots                | JMC  |      |    11 | Yes  | JN, MBP to do final reviews           | JN, MBP suggested fixes/changers. JMC updated. |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                         | JN   |      |    14 | Yes  | Release? Re-review?                   | JMC reviewed. JN updated.                      |
@@ -11,5 +12,3 @@
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module             | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed.  |
 
 #+ATTR_HTML: :style color:red
-
-7 Pull Requests
