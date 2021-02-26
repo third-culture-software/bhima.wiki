@@ -1,17 +1,19 @@
 *10 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                  | User | Size | Files | Pass | Waiting for                               | Status                                        |
-|------+--------------------------------------------------------+------+------+-------+------+-------------------------------------------+-----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5437][5437]] | Enhance chart of stock movement report                 | MBP  |      |    11 | Yes  | JN to review again?                       | JN reviewed, made suggestions. MPB updated.   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5436][5436]] | fix(stock): rewrite monthly consumption report         | JN   |      |     3 | Yes  | CL to review                              | New PR                                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5432][5432]] | fix(stock): make "at risk of expiration" flag work     | JN   |      |     6 | Yes  | JN to release?                            | JN fixed; JMC reviewed again, approved.       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5420][5420]] | Feature aggregate consumption                          | CL   |      |    30 | Yes  | CL to update                              | JN reviewed  & suggested fixes                |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5413][5413]] | [Snyk] Security upgrade lodash from 4.17.20 to 4.17.21 | MBP  |      |     2 | Yes  | Ready to release?                         | JMC did simple test; looks good.              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5402][5402]] | Add link to fiche de stock from articles in stock      | JN   |      |     2 | Yes  | MBP to review                             | New PR; DO NOT MERGE                          |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                              | JN   |      |    12 | Yes  | JN to fix timezone issue with FY creation | JMC did quick test; E2E failed on his system. |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5345][5345]] | Stock exit report whitespace                           | JMC  |      |     6 | Yes  | CL to review, team decision               | JN, MBP reviewed.                             |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5341][5341]] | Refactor: Stock Management                             | JN   |      |    30 | Yes  | Automatic; no action needed.              | DO NOT MERGE                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers                 | JN   |      |    14 | Yes  | MBP to re-review?                         | JN made updates 2021-02-01                    |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                  | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc     | Needs to be merged with master and completed. |
+| Pull | Title                                                          | User | Size | Files | Pass | Waiting for                               | Status                                        |
+|------+----------------------------------------------------------------+------+------+-------+------+-------------------------------------------+-----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5438][5438]] | Fixed expired stock report in refactor-stock-management branch | JMC  |      |     1 | Yes  | MBP to review                             | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5437][5437]] | Enhance chart of stock movement report                         | MBP  |      |    11 | Yes  | JN to review again?                       | JN reviewed, made suggestions. MPB updated.   |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5436][5436]] | fix(stock): rewrite monthly consumption report                 | JN   |      |     3 | Yes  | CL to review                              | New PR                                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5432][5432]] | fix(stock): make "at risk of expiration" flag work             | JN   |      |     6 | Yes  | JN to release?                            | JN fixed; JMC reviewed again, approved.       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5420][5420]] | Feature aggregate consumption                                  | CL   |      |    30 | Yes  | CL to update                              | JN reviewed  & suggested fixes                |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5413][5413]] | [Snyk] Security upgrade lodash from 4.17.20 to 4.17.21         | MBP  |      |     2 | Yes  | Ready to release?                         | JMC did simple test; looks good.              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5402][5402]] | Add link to fiche de stock from articles in stock              | JN   |      |     2 | Yes  | MBP to review                             | New PR; DO NOT MERGE                          |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5347][5347]] | Fix: end to end test bugs                                      | JN   |      |    12 | Yes  | JN to fix timezone issue with FY creation | JMC did quick test; E2E failed on his system. |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5345][5345]] | Stock exit report whitespace                                   | JMC  |      |     6 | Yes  | CL to review, team decision               | JN, MBP reviewed.                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5341][5341]] | Refactor: Stock Management                                     | JN   |      |    30 | Yes  | Automatic; no action needed.              | DO NOT MERGE                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5284][5284]] | Add ignore reversed record to vouchers                         | JN   |      |    14 | Yes  | MBP to re-review?                         | JN made updates 2021-02-01                    |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                          | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc     | Needs to be merged with master and completed. |
 
 #+ATTR_HTML: :style color:red
+
