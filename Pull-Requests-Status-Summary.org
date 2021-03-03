@@ -1,8 +1,7 @@
-*14 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*13 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                    | User | Size | Files | Pass | Waiting for                               | Status                                           |
 |------+----------------------------------------------------------+------+------+-------+------+-------------------------------------------+--------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5461][5461]] | Rename lot at_risk flag to at_risk_of_stock_out          | JMC  |      |     8 | Yes  | JN to review                              | New PR                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5456][5456]] | fix(stock): fix currencies in invoice comparison report  | JN   |      |     1 | Yes  | MBP to review                             | New PR                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5455][5455]] | improve exit report formatting                           | JN   |      |     1 | Yes  | MBP to review                             | New PR                                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5454][5454]] | fix(stock): submit button active only when valid on exit | JN   |      |     1 | Yes  | CL to review                              | New PR                                           |
