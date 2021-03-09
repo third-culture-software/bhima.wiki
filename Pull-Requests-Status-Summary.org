@@ -2,11 +2,11 @@
 
 | Pull | Title                                                                 | User | Size | Files | Pass | Waiting for                           | Status                                       |
 |------+-----------------------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5479][5479]] | fix(patients): remove duplicate stock movements in financial standing | JN   |      |     3 | NO   | CL to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5477][5477]] | remove abherrant AMC/CMM algorithms                                   | JN   |      |     8 | Yes  | MBP to review                         | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5475][5475]] | New stock adjustment receipt                                          | MBP  |      |     8 | Yes  | JN to review                          | New PR. DO NOT MERGE                         |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5472][5472]] | chore: clean up install tests                                         | JN   |      |     5 | Yes  | Review?                               | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5471][5471]] | improve exit report formatting                                        | JN   |      |     1 | Yes  | MBP to review                         | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5488][5488]] | Limit stock sheet link to data of the current year                    | MBP  |      |     4 | Yes  | Reviews? Updates?                     | New PR; JMC Reviewed, had question           |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5484][5484]] | use bhCheckboxTree for actions                                        | JN   |      |     4 | Yes  | JN to finish using it in other tests  | New PR; DO NOT MERGE                         |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5483][5483]] | fix: typo in old migration script                                     | JN   |      |     1 | Yes  | Review by CL or Release?              | JMC reviewed/approved                        |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5479][5479]] | fix(patients): remove duplicate stock movements in financial standing | JN   |      |     4 | Yes  | CL to review                          | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5472][5472]] | chore: clean up install tests                                         | JN   |      |     5 | Yes  | JN to update? Release?                | JMC reviewed/approved.                       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                 | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
