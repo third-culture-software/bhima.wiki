@@ -1,9 +1,7 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*3 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                   | User | Size | Files | Pass | Waiting for                           | Status                                       |
 |------+---------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5521][5521]] | fix(stock): stock movement status on delete             | JN   |      |     2 | Yes  | MBP to review                         | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5513][5513]] | remove unconfirmed purchase orders                      | JN   |      |     8 | Yes  | JN to release?                        | JMC reviewed again                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry | JMC  |      |     5 | Yes  | JMC updating, adding tests            | JN reviewed, found oversight;  DO NOT MERGE  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
