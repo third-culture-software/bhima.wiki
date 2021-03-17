@@ -1,17 +1,13 @@
 *11 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                                 | User | Size | Files | Pass | Waiting for                           | Status                                       |
-|------+-----------------------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5513][5513]] | remove unconfirmed purchase orders                                    | JN   |      |     6 | Yes  | JN to update? / Release?              | JMC reviewed                                 |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5511][5511]] | Remove stock movement                                                 | MBP  |      |     7 | Yes  | MBP to update                         | JN reviewed + suggestiosn;  DO NOT MERGE     |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5509][5509]] | add user to stock movement registry                                   | JN   |      |     2 | Yes  | JN to update? / Release?              | JMC reviewed find small issue                |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5507][5507]] | 5450 use stock movement status for stock out check                    | JN   |      |     9 | Yes  | JN to update? / Release?              | MBP reviewed.  DO NOT MERGE                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry               | JMC  |      |     5 | Yes  | JMC updating, adding tests            | JN reviewed, found oversight;  DO NOT MERGE  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5499][5499]] | Updated algorithm names                                               | JMC  |      |     9 | Yes  | MBP to take final look, then release  | JN, MBP reviewed                             |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5496][5496]] | Group changes on financial status                                     | JN   |      |     5 | Yes  | JN to update? / Release?              | CL reviewed                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5484][5484]] | use bhCheckboxTree for actions                                        | JN   |      |     4 | Yes  | Needs review                          | ?                                            |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5483][5483]] | fix: typo in old migration script                                     | JN   |      |     1 | Yes  | Review by CL or Release?              | JMC reviewed/approved                        |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5479][5479]] | fix(patients): remove duplicate stock movements in financial standing | JN   |      |     4 | Yes  | CL to review                          | Waiting for review                           |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                 | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
+| Pull | Title                                                   | User | Size | Files | Pass | Waiting for                            | Status                                       |
+|------+---------------------------------------------------------+------+------+-------+------+----------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5513][5513]] | remove unconfirmed purchase orders                      | JN   |      |     6 | Yes  | JN to update? / release?               | JMC reviewed                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5511][5511]] | Remove stock movement                                   | MBP  |      |     7 | Yes  | MBP to update                          | JN reviewed + suggestiosn;  DO NOT MERGE     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5509][5509]] | add user to stock movement registry                     | JN   |      |     3 | Yes  | JN to release?                         | JMC reviewed with non-blocking question.     |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5507][5507]] | 5450 use stock movement status for stock out check      | JN   |      |    10 | Yes  | JN to update? / release? / new review? | MBP reviewed.  DO NOT MERGE                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry | JMC  |      |     5 | Yes  | JMC updating, adding tests             | JN reviewed, found oversight;  DO NOT MERGE  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5484][5484]] | use bhCheckboxTree for actions                          | JN   |      |     4 | Yes  | JN to release?                         | JMC Reviewed                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc  | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
