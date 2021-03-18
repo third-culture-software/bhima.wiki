@@ -2,8 +2,8 @@
 
 | Pull | Title                                                   | User | Size | Files | Pass | Waiting for                           | Status                                       |
 |------+---------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5523][5523]] | Print out separators between each sub-test              | JMC  |      |     1 | Yes  | CL to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry | JMC  |      |     5 | Yes  | JMC updating, adding tests            | JN reviewed, found oversight;  DO NOT MERGE  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5525][5525]] | Update purchase orders                                  | JN   |      |    18 | Yes  | JMC, MBP to review                    | New PR, JN updated;   DO NOT MERGE           |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry | JMC  |      |     8 | Yes  | JN to review                          | Working but needs E2E tests;  DO NOT MERGE   |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
