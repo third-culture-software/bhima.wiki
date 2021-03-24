@@ -1,10 +1,8 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*2 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                   | User | Size | Files | Pass | Waiting for                           | Status                                       |
-|------+---------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5534][5534]] | remove integration table                                | JN   |      |     5 | NO   | JN to fix tests; MPB to review        | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5525][5525]] | Update purchase orders                                  | JN   |      |    21 | Yes  | JMC, MBP to review again              | New PR, JN updated;   DO NOT MERGE           |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5506][5506]] | Prevent expired lots from being selected in stock entry | JMC  |      |     8 | Yes  | Release?                              | Working but needs E2E tests;  DO NOT MERGE   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                   | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
+| Pull | Title                                 | User | Size | Files | Pass | Waiting for                           | Status                                       |
+|------+---------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5525][5525]] | Update purchase orders                | JN   |      |    21 | Yes  | MBP to review again and release?      | JN updated, JMC reviewed twice.              |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
