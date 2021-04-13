@@ -1,10 +1,8 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*2 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                              | User | Size | Files | Pass | Waiting for                           | Status                                       |
-|------+----------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5566][5566]] | Added Euros and fixed exchange rate selection page | JMC  |      |    13 | Yes  | JN to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                      | MBP  |      |    23 | Yes  | MPB to update?                        | JN reviewed                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5557][5557]] | Fix: end to end test bugs                          | JN   |      |    30 | Yes  | Final review                          | Now working!                                 |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module              | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
+| Pull | Title                                 | User | Size | Files | Pass | Waiting for                             | Status                                       |
+|------+---------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool         | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
