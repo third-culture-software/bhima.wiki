@@ -1,10 +1,8 @@
-*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*3 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                                 | User | Size | Files | Pass | Waiting for                             | Status                                                   |
 |------+-----------------------------------------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5575][5575]] | feature(Define Purchase interval)                                     | CL   |      |    21 | Yes  | Review by JN, JMC                       | New PR                                                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5574][5574]] | Remove mailgun and add nodemailer                                     | JN   |      |     5 | Yes  | JN to update                            | JMC reviewed, Error: sends email without report attached |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5573][5573]] | Move delete records to a role_action instead of an enterprise_setting | JN   |      |    30 | Yes  | JN to update                            | JMC reviewed                                             |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5573][5573]] | Move delete records to a role_action instead of an enterprise_setting | JN   |      |    30 | Yes  | JN to release? update?                  | JMC reviewed again                                       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                                         | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                              |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                 | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed             |
 
