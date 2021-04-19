@@ -1,9 +1,9 @@
 *3 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                                 | User | Size | Files | Pass | Waiting for                             | Status                                                   |
-|------+-----------------------------------------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5573][5573]] | Move delete records to a role_action instead of an enterprise_setting | JN   |      |    30 | Yes  | JN to release? update?                  | JMC reviewed again                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                                         | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                              |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                 | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed             |
+| Pull | Title                                               | User | Size | Files | Pass | Waiting for                             | Status                                       |
+|------+-----------------------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5578][5578]] | Allow Purchase Requests to use different currencies | JMC  |      |    15 | Yes  | JN to review                            | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                       | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module               | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
