@@ -2,7 +2,6 @@
 
 | Pull | Title                                 | User | Size | Files | Pass | Waiting for                             | Status                                       |
 |------+---------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5582][5582]] | fix(stock): remove lot.origin_uuid    | JN   |      |    24 | Yes  | JN to release?                          | Labels: Bug Fix, Do Not Merge                |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool         | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                  |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed |
 
