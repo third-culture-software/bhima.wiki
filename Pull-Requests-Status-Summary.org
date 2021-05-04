@@ -1,10 +1,11 @@
-*4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+*5 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                      | User | Size | Files | Pass | Waiting for                             | Status                                       |
-|------+------------------------------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5592][5592]] | Save purchase order stock movements in enterprise currency | JMC  |      |     3 | Yes  | JN to review                            | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5591][5591]] | link stock movement transaction                            | JN   |      |     3 | Yes  | MBP to review                           | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                              | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                  |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                      | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed |
+| Pull | Title                                             | User | Size | Files | Pass | Waiting for                             | Status                                       |
+|------+---------------------------------------------------+------+------+-------+------+-----------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5601][5601]] | Fix the testing period for aggregated consumption | MBP  |      |     1 | NO   | Updates by MBP/JN                       | JMC suggested a fix                          |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5599][5599]] | Rumer report                                      | CL   |      |    14 | NO   | Update by CL, Review by JN              | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5598][5598]] | Upgrade to GitHub-native Dependabot               | Bot  |      |     1 | NO   | Reviews?                                | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                     | MBP  |      |    23 | Yes  | MPB to update (remove migration script) | JN reviewed                                  |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module             | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc   | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
