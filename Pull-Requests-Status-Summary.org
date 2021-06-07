@@ -1,12 +1,13 @@
-7 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
 | Pull | Title                                                    | User | Size | Files | Pass | Waiting for                           | Status                                       |
 |------+----------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5727][5727]] | Implement aggregate stock consumption per patient report | JMC  |      |    14 | Yes  | HB to review                          | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5732][5732]] | Updated the 'until date' label                           | JMC  |      |     3 | Yes  | CL to review                          | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5728][5728]] | Journal History Module                                   | MBP  |      |    22 | Yes  | JN to review                          | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5727][5727]] | Implement aggregate stock consumption per patient report | JMC  |      |    14 | Yes  | JN to review                          | New PR                                       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5722][5722]] | add currency to stock sheet                              | JN   |      |     5 | Yes  | JMC to review                         | New PR                                       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5720][5720]] | fix(purchase): wait for inventory before edit            | JN   |      |     1 | Yes  | Review?                               | New PR                                       |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5714][5714]] | improvement(Depot)                                       | CL   |      |     2 | Yes  | Update by CL? Review by MBP?          | Reviews by                                   |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5705][5705]] | add loading icon for depot select                        | JN   |      |     3 | Yes  | MBP to review                         | Waiting for review                           |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                            | MBP  |      |    23 | Yes  | ?                                     | ?                                            |
 | [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                    | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
