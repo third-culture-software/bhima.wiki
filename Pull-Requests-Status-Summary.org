@@ -1,14 +1,10 @@
-8 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
+4 Pull Requests (excluding Draft and chore/bump dependabot PRs)*
 
-| Pull | Title                                                    | User | Size | Files | Pass | Waiting for                           | Status                                       |
-|------+----------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5737][5737]] | Fix editing of purchase orders                           | JMC  |      |     6 | Yes  | JN to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5732][5732]] | Updated the 'until date' label                           | JMC  |      |     3 | Yes  | CL to re-review/release               | CL reviewed, suggested change to French item |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5728][5728]] | Journal History Module                                   | MBP  |      |    22 | Yes  | JN to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5727][5727]] | Implement aggregate stock consumption per patient report | JMC  |      |    14 | Yes  | JN to review                          | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5722][5722]] | add currency to stock sheet                              | JN   |      |     5 | Yes  | JMC to review                         | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5720][5720]] | fix(purchase): wait for inventory before edit            | JN   |      |     1 | Yes  | Review?                               | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                            | MBP  |      |    23 | Yes  | ?                                     | ?                                            |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                    | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
+| Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                           | Status                                       |
+|------+--------------------------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5763][5763]] | Automatically merge lots for inventory items with zero quantity in stock | JMC  |      |    12 | Yes  | JN review                             | New PR                                       |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5762][5762]] | Feature filter requisition                                               | CL   |      |     9 | Yes  | CL to update                          | MBP reviewed                                 |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                                            | MBP  |      |    23 | Yes  | ?                                     | ?                                            |
+| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
 
 #+ATTR_HTML: :style color:red
