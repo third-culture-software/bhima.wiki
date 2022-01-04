@@ -107,8 +107,8 @@ will be used.  The process is as follows:
   `DB_NAME` environmental variable in the call to `yarn migrate` as follows: `DB_NAME=$DATABASE yarn migrate`.
 - Run `yarn migrate` to produce a local file `migrate-<site>.sql` file
   containing the migration commands (from
-  `server/models/migrations/next/migrate.sql`).  NOTE:
-  - In the past, all files in this directory ending in `.sql` would be
+  `server/models/migrations/next/migrate.sql`).
+  - NOTE: In the past, all files in this directory ending in `.sql` would be
     included in 'yarn migrate'.  This has changed (2020-11-11 in PR 5101) to
     include this specific file and any files that match
     `server/models/migrations/next/migrate-<site>.sql`), where <site> is the
