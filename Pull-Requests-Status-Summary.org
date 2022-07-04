@@ -2,9 +2,6 @@
 
 | Pull | Title                                                                    | User | Size | Files | Pass | Waiting for                           | Status                                       |
 |------+--------------------------------------------------------------------------+------+------+-------+------+---------------------------------------+----------------------------------------------|
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5763][5763]] | Automatically merge lots for inventory items with zero quantity in stock | JMC  |      |    12 | Yes  | JN review                             | New PR                                       |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5762][5762]] | Feature filter requisition                                               | CL   |      |     9 | Yes  | CL to update                          | MBP reviewed                                 |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/5558][5558]] | CDR Peremption Reporting Tool                                            | MBP  |      |    23 | Yes  | ?                                     | ?                                            |
-| [[https://github.com/IMA-WorldHealth/bhima/pull/4837][4837]] | Feat(Setting) donor management module                                    | JL   | XL   |    30 | NO   | JN to update/fix merge conflicts, etc | Needs to be merged with master and completed |
+
 
 #+ATTR_HTML: :style color:red
